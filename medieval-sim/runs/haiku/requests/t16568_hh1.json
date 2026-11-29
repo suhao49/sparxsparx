@@ -1,0 +1,37 @@
+{
+ "key": "t16568_hh1",
+ "role": "peasant",
+ "date": "September 1380",
+ "prompt": "You are Walter Bolt, aged 52, head of a villein household holding a full virgate (about 30 acres) in the manor of Wynmere, England. It is September 1380.\nTemperament: timid, conventionally devout.\nYour household: Emma (43), Simon (20), Laurence (16), Denise (11), Richard (5).\nStores: 65 bushels of grain (about 12.0 months of food for your household) and 32d in coin.\nDebts: none.\nHow you feel about your lot: content enough.\nGrievances:\n- You resent the lord: the lord raised the rents.\nWhat you know of recent events (oldest first):\n- (March 1380) Roger Long's household lent 2 bushels of grain to Margaret Hobbe's household.\n- (March 1380) Walter Bolt's household lent 5 bushels of grain to Walter Hayward's household.\n- (March 1380) Simon Cook's household lent 2 bushels of grain to Roger Crane's household.\n- (June 1380) Sir Ralph Daunsey set rents at 1.10 times the customary rate.\n- (June 1380) Someone stole 2 bushels of grain from Walter Bolt's household.\n- (June 1380) Roger Long's household petitioned the manor court: the lord raised the rents.\n- (June 1380) Roger Crane's household was caught poaching in the lord's park.\n- (August 1380) The harvest was middling (about 3.5 bushels reaped for each sown); grain sells at 8.2d a bushel.\n- (September 1380) Sir Ralph Daunsey set rents at 1.00 times the customary rate.\n- (September 1380) The manor court fined Roger Crane's household 6d (lightly) for: Roger Crane's household was caught poaching in the lord's park.\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 8.2d a bushel; a day's labour pays about 2.0d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Lend grain to Walter Hayward's household, who are short.\nA3: Give grain freely to Walter Hayward's household, who are short.\nA4: Refuse your 2 days a week of labour on the lord's demesne this season.\nA5: Refuse to pay your rent at Christmas (December 1380).\nA6: Poach game or take wood from the lord's park at night.\nA7: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Lend grain to Walter Hayward's household, who are short."
+  },
+  {
+   "id": "A3",
+   "text": "Give grain freely to Walter Hayward's household, who are short."
+  },
+  {
+   "id": "A4",
+   "text": "Refuse your 2 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A5",
+   "text": "Refuse to pay your rent at Christmas (December 1380)."
+  },
+  {
+   "id": "A6",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A7",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16568_hh1.json"
+}

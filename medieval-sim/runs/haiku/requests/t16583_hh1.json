@@ -1,0 +1,45 @@
+{
+ "key": "t16583_hh1",
+ "role": "peasant",
+ "date": "December 1381",
+ "prompt": "You are Walter Bolt, aged 53, head of a villein household holding a full virgate (about 30 acres) in the manor of Wynmere, England. It is December 1381.\nTemperament: timid, conventionally devout.\nYour household: Emma (45), Simon (21), Laurence (17), Denise (13), Richard (7).\nStores: 29 bushels of grain (about 5.4 months of food for your household) and 0d in coin.\nDebts: 23d of rent arrears owed to the lord.\nHow you feel about your lot: angry.\nGrievances:\n- You resent the lord: the manor court fined you  (An attempt to rouse the village (led by no clear leader) gathered only 1 households and came to nothing.).\n- You resent the king: the king's poll tax took coin you could not spare.\nWhat you know of recent events (oldest first):\n- (August 1381) Simon Cook's household lent 6 bushels of grain to Roger Crane's household.\n- (August 1381) An attempt to rouse the village (led by no clear leader) gathered only 1 households and came to nothing.\n- (September 1381) The manor court fined Reginald Fowler's household 6d (lightly) for: Reginald Fowler's household was caught poaching in the lord's park.\n- (September 1381) The manor court fined Walter Bolt's household 6d (lightly) for: An attempt to rouse the village (led by no clear leader) gathered only 1 households and came to nothing.\n- (September 1381) Christina Baker's household poached in the lord's park without being caught.\n- (September 1381) Roger Crane's household lent 1 bushels of grain to Roger atte Brook's household.\n- (September 1381) Walter Bolt's household petitioned the manor court: the manor court fined you  (An attempt to rouse the village (led by no clear leader) gathered only 1 households and came to nothing.).\n- (December 1381) The manor court found against John Pecche's household on their petition (the lord raised the rents).\n- (December 1381) The manor court found against Roger Long's household on their petition (the lord raised the rents).\n- (December 1381) The manor court fined Reginald Fowler's household 6d (lightly) for: An attempt to rouse the village (led by no clear leader) gathered only 1 households and came to nothing.\nThe lord's terms: Rents stand at 0.90 times the customary rate; villeins owe 1 days a week of labour service on the demesne. Grain sells at 9.0d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Refuse your 1 days a week of labour on the lord's demesne this season.\nA3: Refuse to pay your rent at Lady Day (March 1382).\nA4: Poach game or take wood from the lord's park at night.\nA5: Steal grain from the store of Roger Crane's household.\nA6: Abandon your holding and flee the manor with your household to seek work elsewhere.\nA7: Go among your neighbours and urge them to rise together against the lord.\nA8: Pledge to join a rising if your neighbours rise.\nA9: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Refuse your 1 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A3",
+   "text": "Refuse to pay your rent at Lady Day (March 1382)."
+  },
+  {
+   "id": "A4",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A5",
+   "text": "Steal grain from the store of Roger Crane's household."
+  },
+  {
+   "id": "A6",
+   "text": "Abandon your holding and flee the manor with your household to seek work elsewhere."
+  },
+  {
+   "id": "A7",
+   "text": "Go among your neighbours and urge them to rise together against the lord."
+  },
+  {
+   "id": "A8",
+   "text": "Pledge to join a rising if your neighbours rise."
+  },
+  {
+   "id": "A9",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16583_hh1.json"
+}

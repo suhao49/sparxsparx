@@ -1,0 +1,53 @@
+{
+ "key": "t16583_hh13",
+ "role": "peasant",
+ "date": "December 1381",
+ "prompt": "You are John Brewster, aged 37, head of a villein household holding a cottage and about 3 acres in the manor of Wynmere, England. It is December 1381.\nTemperament: bold, worldly.\nYour household: Juliana (34), Ralph (11), Laurence (6), Ralph (3), Rose (2).\nStores: 0 bushels of grain (about 0.0 months of food for your household) and 49d in coin.\nDebts: 4 bushels owed to Elias Cooper's household.\nHow you feel about your lot: resentful.\nGrievances:\n- You resent the king: the king's poll tax took coin you could not spare.\nWhat you know of recent events (oldest first):\n- (August 1381) An attempt to rouse the village (led by no clear leader) gathered only 1 households and came to nothing.\n- (September 1381) The manor court fined Reginald Fowler's household 6d (lightly) for: Reginald Fowler's household was caught poaching in the lord's park.\n- (September 1381) The manor court fined Walter Bolt's household 6d (lightly) for: An attempt to rouse the village (led by no clear leader) gathered only 1 households and came to nothing.\n- (September 1381) Adam Gardiner's household lent 2 bushels of grain to William Walshe's household.\n- (September 1381) Geoffrey Taylor's household lent 3 bushels of grain to Peter atte Wode's household.\n- (September 1381) Elias Cooper's household refused to lend grain to John Brewster's household.\n- (September 1381) Elias Cooper's household lent 4 bushels of grain to Roger atte Brook's household.\n- (December 1381) The manor court found against John Pecche's household on their petition (the lord raised the rents).\n- (December 1381) The manor court found against Roger Long's household on their petition (the lord raised the rents).\n- (December 1381) The manor court fined Reginald Fowler's household 6d (lightly) for: An attempt to rouse the village (led by no clear leader) gathered only 1 households and came to nothing.\nThe lord's terms: Rents stand at 0.90 times the customary rate; villeins owe 1 days a week of labour service on the demesne. Grain sells at 9.0d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Ask Elias Cooper's household to lend you grain.\nA3: Ask John Thatcher's household to lend you grain.\nA4: Refuse your 1 days a week of labour on the lord's demesne this season.\nA5: Refuse to pay your rent at Lady Day (March 1382).\nA6: Poach game or take wood from the lord's park at night.\nA7: Steal grain from the store of Elias Cooper's household.\nA8: Steal grain from the store of John Thatcher's household.\nA9: Abandon your holding and flee the manor with your household to seek work elsewhere.\nA10: Pledge to join a rising if your neighbours rise.\nA11: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Ask Elias Cooper's household to lend you grain."
+  },
+  {
+   "id": "A3",
+   "text": "Ask John Thatcher's household to lend you grain."
+  },
+  {
+   "id": "A4",
+   "text": "Refuse your 1 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A5",
+   "text": "Refuse to pay your rent at Lady Day (March 1382)."
+  },
+  {
+   "id": "A6",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A7",
+   "text": "Steal grain from the store of Elias Cooper's household."
+  },
+  {
+   "id": "A8",
+   "text": "Steal grain from the store of John Thatcher's household."
+  },
+  {
+   "id": "A9",
+   "text": "Abandon your holding and flee the manor with your household to seek work elsewhere."
+  },
+  {
+   "id": "A10",
+   "text": "Pledge to join a rising if your neighbours rise."
+  },
+  {
+   "id": "A11",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16583_hh13.json"
+}

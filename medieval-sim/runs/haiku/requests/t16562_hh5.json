@@ -1,0 +1,49 @@
+{
+ "key": "t16562_hh5",
+ "role": "peasant",
+ "date": "March 1380",
+ "prompt": "You are Nicholas Walshe, aged 52, head of a villein household holding a cottage with no land in the manor of Wynmere, England. It is March 1380.\nTemperament: cautious, conventionally devout.\nYour household: Lettice (44), William (18), Emma (15), Lucy (8), Sarah (5), John (2).\nStores: 0 bushels of grain (about 0.0 months of food for your household) and 155d in coin.\nDebts: none.\nHow you feel about your lot: content enough.\nGrievances:\n- None in particular.\nWhat you know of recent events (oldest first):\n- Nothing of note.\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 7.0d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Ask Adam Gardiner's household to lend you grain.\nA3: Ask John Thatcher's household to lend you grain.\nA4: Ask Roger Long's household to lend you grain.\nA5: Refuse to pay your rent at Midsummer (June 1380).\nA6: Poach game or take wood from the lord's park at night.\nA7: Steal grain from the store of Adam Gardiner's household.\nA8: Steal grain from the store of John Thatcher's household.\nA9: Abandon your holding and flee the manor with your household to seek work elsewhere.\nA10: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Ask Adam Gardiner's household to lend you grain."
+  },
+  {
+   "id": "A3",
+   "text": "Ask John Thatcher's household to lend you grain."
+  },
+  {
+   "id": "A4",
+   "text": "Ask Roger Long's household to lend you grain."
+  },
+  {
+   "id": "A5",
+   "text": "Refuse to pay your rent at Midsummer (June 1380)."
+  },
+  {
+   "id": "A6",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A7",
+   "text": "Steal grain from the store of Adam Gardiner's household."
+  },
+  {
+   "id": "A8",
+   "text": "Steal grain from the store of John Thatcher's household."
+  },
+  {
+   "id": "A9",
+   "text": "Abandon your holding and flee the manor with your household to seek work elsewhere."
+  },
+  {
+   "id": "A10",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16562_hh5.json"
+}

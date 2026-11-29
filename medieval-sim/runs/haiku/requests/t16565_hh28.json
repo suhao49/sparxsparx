@@ -1,0 +1,33 @@
+{
+ "key": "t16565_hh28",
+ "role": "peasant",
+ "date": "June 1380",
+ "prompt": "You are Laurence Webbe, aged 44, head of a villein household holding a half-virgate (about 15 acres) in the manor of Wynmere, England. It is June 1380.\nTemperament: timid, deeply pious.\nYour household: Beatrice (42), Laurence (19), Matilda (4).\nStores: 4 bushels of grain (about 1.3 months of food for your household) and 142d in coin.\nDebts: none.\nHow you feel about your lot: content enough.\nGrievances:\n- You resent the lord: the lord raised the rents.\nWhat you know of recent events (oldest first):\n- (March 1380) Alan Fletcher's household lent 3 bushels of grain to Peter atte Wode's household.\n- (March 1380) Laurence Webbe's household refused to lend grain to Felicia Wright's household.\n- (March 1380) Elias Cooper's household refused to lend grain to Roger atte Brook's household.\n- (March 1380) Roger Long's household lent 2 bushels of grain to Margaret Hobbe's household.\n- (June 1380) Sir Ralph Daunsey set rents at 1.10 times the customary rate.\nThe lord's terms: Rents stand at 1.10 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 7.0d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Petition the manor court for redress: the lord raised the rents.\nA3: Refuse your 2 days a week of labour on the lord's demesne this season.\nA4: Refuse to pay your rent at Michaelmas (September 1380).\nA5: Poach game or take wood from the lord's park at night.\nA6: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Petition the manor court for redress: the lord raised the rents."
+  },
+  {
+   "id": "A3",
+   "text": "Refuse your 2 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A4",
+   "text": "Refuse to pay your rent at Michaelmas (September 1380)."
+  },
+  {
+   "id": "A5",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A6",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16565_hh28.json"
+}

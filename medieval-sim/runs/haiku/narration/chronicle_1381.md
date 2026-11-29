@@ -1,0 +1,13 @@
+In this year of 1381 the manor of Wynmere held one hundred and twenty-one souls in two and thirty households, one soul fewer than the year before.
+
+In January the king's poll tax was gathered. Each household paid according to its number, most at twenty-four pence or thirty-six, the households of Walter Bolt and Alan Fletcher at forty-eight, and Christina Baker, Margaret Hobbe, Maud Smith and Felicia Folkes at twelve. In that same month John Walshe died, aged three.
+
+In March the manor court found against the households of Hugh Colyn and Alan Fletcher upon their petitions, the lord having raised the rents, and it rejected the petition of Philip Herring's household. Roger Crane's household was taken poaching in the lord's park. Two infants, Adam Webbe and, in April, Juliana Cooper, died at no age at all.
+
+In June came grievous news from the market: the commons of Essex and Kent had risen, burned manor records, and marched on London. Within Wynmere the household of John Godwin went hungry. Walter Bolt's household could pay only seven pence of its thirty-pence rent, leaving arrears of twenty-three pence, and John Godwin's paid nothing of its fifteen-pence rent. Sir Ralph Daunsey secured the sheriff's support against disorder. Several households, among them those of Roger Crane, Hugh Colyn, John Pecche and Reginald Fowler, were caught poaching and fined sixpence each. An attempt to rouse the village, led by no clear leader, gathered only six households and came to nothing. John Godwin died, aged forty-two, and the lord took the best beast of Cecily Godwin's household as heriot.
+
+In July the market brought word that the rebels had dispersed and that the king's justices were hanging ringleaders across the shires. The households of Walter Bolt and Cecily Godwin went hungry. Walter Hayward's household was fined twenty-four pence, heavily, for the attempt to rouse the village. Cecily Godwin's household petitioned the court, and the lord raised the rents.
+
+The harvest of August was poor, about three and a fifth bushels reaped for each sown, and grain sold at nine pence the bushel. Sir Ralph Daunsey lowered rents to nine-tenths of the customary rate and remitted a day of service, so that the tenants now owe one day a week. Through the late summer many households lent grain to their neighbours, Simon Cook's and Roger Long's among them.
+
+September brought further fines, and Walter Bolt's household was fined sixpence after its own petition. In December the court again found against the households of John Pecche and Roger Long upon their petitions, the lord having raised the rents. Reginald Fowler's household was fined sixpence, and a last attempt to rouse the village gathered only one household and came to nothing.

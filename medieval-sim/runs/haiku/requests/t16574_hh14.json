@@ -1,0 +1,37 @@
+{
+ "key": "t16574_hh14",
+ "role": "peasant",
+ "date": "March 1381",
+ "prompt": "You are Hugh Colyn, aged 59, head of a villein household holding a cottage and about 3 acres in the manor of Wynmere, England. It is March 1381.\nTemperament: reckless, worldly.\nYour household: Isabel (58), Henry (14).\nStores: 0 bushels of grain (about 0.0 months of food for your household) and 266d in coin.\nDebts: 1 bushels owed to John Thatcher's household.\nHow you feel about your lot: resentful.\nGrievances:\n- You resent the lord: the manor court rejected your petition.\n- You resent the king: the king's poll tax took coin you could not spare.\n- You resent the lord: the lord raised the rents.\nWhat you know of recent events (oldest first):\n- (December 1380) The manor court fined Christina Baker's household 6d (lightly) for: Christina Baker's household refused labour service on the demesne.\n- (December 1380) The manor court fined Roger Crane's household 6d (lightly) for: Roger Crane's household was caught poaching in the lord's park.\n- (December 1380) Elias Cooper's household refused to lend grain to Roger atte Brook's household.\n- (December 1380) Walter Hayward's household poached in the lord's park without being caught.\n- (December 1380) Roger Long's household lent 3 bushels of grain to Margaret Hobbe's household.\n- (December 1380) John Thatcher's household refused to lend grain to Hugh Colyn's household.\n- (December 1380) Elias Cooper's household refused to lend grain to John Brewster's household.\n- (January 1381) Hugh Colyn's household paid 24d to the king's poll tax.\n- (March 1381) The manor court found against Hugh Colyn's household on their petition (the lord raised the rents).\n- (March 1381) The manor court found against Alan Fletcher's household on their petition (the lord raised the rents).\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 8.2d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Petition the manor court for redress: the manor court rejected your petition.\nA3: Refuse your 2 days a week of labour on the lord's demesne this season.\nA4: Refuse to pay your rent at Midsummer (June 1381).\nA5: Poach game or take wood from the lord's park at night.\nA6: Abandon your holding and flee the manor with your household to seek work elsewhere.\nA7: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Petition the manor court for redress: the manor court rejected your petition."
+  },
+  {
+   "id": "A3",
+   "text": "Refuse your 2 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A4",
+   "text": "Refuse to pay your rent at Midsummer (June 1381)."
+  },
+  {
+   "id": "A5",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A6",
+   "text": "Abandon your holding and flee the manor with your household to seek work elsewhere."
+  },
+  {
+   "id": "A7",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16574_hh14.json"
+}
