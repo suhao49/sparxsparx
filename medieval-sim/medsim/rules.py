@@ -104,7 +104,7 @@ def _poll_tax(w: World, rate: float, min_age: int):
         eid = w.emit("POLL_TAX", f"{w.hh_label(h.id)} paid {paid:.0f}d to the king's poll tax"
                      + (" after hiding some of its members from the collectors." if evade else "."),
                      hh=[h.id], data={"paid": round(paid, 1), "evaded": evade}, gossip=evade)
-        w.add_grievance(h, "crown", eid, 0.25, "the king's poll tax took coin you could not spare")
+        w.add_grievance(h, "crown", eid, 0.25, "the king's poll tax took coin that could not be spared")
 
 
 def _tax_commission(w: World):
@@ -119,7 +119,7 @@ def _tax_commission(w: World):
         _bump(h, 0.15)
         eid = w.emit("TAX_COMMISSION", f"The king's commissioners fined {w.hh_label(hid)} {paid:.0f}d "
                      "for hiding members from the poll tax.", hh=[hid], lord_knows=True)
-        w.add_grievance(h, "crown", eid, 0.5, "the king's commissioners fined you over the poll tax")
+        w.add_grievance(h, "crown", eid, 0.5, "the king's commissioners imposed a fine over the poll tax")
     m.poll_tax_evaders = []
 
 
@@ -265,7 +265,7 @@ def _succession(w: World, h):
         w.manor.lord_coin += heriot * 0.5 + 0  # beast valued in kind; half realised as coin
         eid = w.emit("HERIOT", f"The lord took the best beast of {w.hh_label(h.id)} as heriot.",
                      hh=[h.id], lord_knows=True)
-        w.add_grievance(h, "lord", eid, 0.1, "the lord took your best beast as heriot")
+        w.add_grievance(h, "lord", eid, 0.1, "the lord took the best beast as heriot")
 
 
 def dissolve(w: World, h, why: str):
@@ -510,8 +510,11 @@ def resolve_mobilisation(w: World, leaders: set, joined: set, abstain: set):
     need = max(5, math.ceil(0.25 * len(act)))
     names_l = ", ".join(w.hh_label(x) for x in sorted(leaders)) or "no clear leader"
     if len(mob) < need:
+        culprits = sorted(leaders) or sorted(joined) or sorted(mob)
+        n = len(mob)
         eid = w.emit("MUSTER_FAILED", f"An attempt to rouse the village (led by {names_l}) gathered only "
-                     f"{len(mob)} households and came to nothing.", hh=sorted(mob))
+                     f"{n} household{'s' if n != 1 else ''} and came to nothing.",
+                     hh=culprits + sorted(mob - set(culprits)))
         if r.random() < 0.5:
             w.knows[eid].add(LORD)
             m.unfined.append(eid)
@@ -566,7 +569,7 @@ def reprisal(w: World):
         paid = _pay(w, h, fine)
         m.lord_coin += paid * 0.5
         _bump(h, -0.25)
-        w.add_grievance(h, "crown", eid, 0.4, "the royal commission fined you for the rising")
+        w.add_grievance(h, "crown", eid, 0.4, "the royal commission imposed a fine for the rising")
         if hid in m.reprisal_leaders and r.random() < 0.4:
             hd = w.head(h)
             if hd:

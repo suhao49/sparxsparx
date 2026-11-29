@@ -106,3 +106,13 @@ def test_validate_lord_rejects_conflicts():
     assert actions.validate_lord(opts, ["L999"]) is None           # unknown id
     assert actions.validate_lord(opts, [rent[0]]) is not None
     assert actions.validate_lord(opts, [opts[-1]["id"], rent[0]]) is None  # NO_ACTION + other
+
+
+def test_event_and_grievance_text_is_third_person():
+    eng = engine.headless(11, 1379, 48, scenario="stress")
+    w = eng.w
+    for e in w.events:
+        assert " you" not in e["text"].lower() and "your " not in e["text"].lower(), e["text"]
+    for h in w.households.values():
+        for g in h.grievances:
+            assert "you" not in g["text"].lower(), g["text"]

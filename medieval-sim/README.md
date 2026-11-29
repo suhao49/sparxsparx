@@ -52,16 +52,16 @@ python3 -m pytest -q tests
 
 ## Results
 
-### Phase 1: code policies only, 30 seeds × 60 years from 1340 ([results/phase1.json](results/phase1.json))
+### Phase 1: code policies only, 30 seeds × 60 years from 1340 ([results/phase1.json](results/phase1.json), current code)
 
 | Exit criterion (PLAN §8) | Result | Pass |
 |---|---|---|
-| Life expectancy at birth of 25–35 | 32.4–32.9 mean across scenarios (single runs 28.8–38.6) | Yes (means) |
-| Population trend ±1%/yr outside shocks | Baseline +0.05%/yr (range −0.38 to +0.42); historical −0.76%/yr (post-plague decline) | Yes |
+| Life expectancy at birth of 25–35 | 32.5–32.8 mean across scenarios (single runs 28.8–38.6) | Yes (means) |
+| Population trend ±1%/yr outside shocks | Baseline +0.05%/yr (range −0.89 to +0.43); historical −0.79%/yr (post-plague decline) | Yes |
 | Village extinction < 1% of runs | 0 of 150 | Yes |
 | Determinism (same seed → identical event log) | Identical hash; also tested in `tests/` | Yes |
-| Rare risings at baseline | Baseline 0.69 per 50 years; under stress 2.11 per 50 years (12d poll tax and commission every 2 years) | Yes |
-| Doubling rent raises unrest and resistance | Rent 2.0 vs 1.0: mean unrest 0.137 vs 0.113, risings 1.5 vs 0.89 per 50 years, flights 12.3 vs 10.5 per run. Total resistance events per year flat (25.1 vs 25.4) | Partial |
+| Rare risings at baseline | Baseline 0.61 per 50 years; under stress 2.28 per 50 years (12d poll tax and commission every 2 years) | Yes |
+| Doubling rent raises unrest and resistance | Rent 2.0 vs 1.0: mean unrest 0.139 vs 0.112, risings 1.47 vs 0.78 per 50 years, flights 12.0 vs 10.1 per run. Total resistance events per year flat (25.3 vs 25.5) | Partial |
 
 The total resistance count is dominated by poaching driven by hunger, which does not respond to rent.
 The rent signal shows up in unrest, flight and risings, but not in the aggregate count.
@@ -107,8 +107,8 @@ found two errors the checker cannot detect:
 
 ### Observed problems
 
-Engine bugs found by this run (fixed in the commit after the run; the run artifacts correspond to the
-commit that contains them):
+Engine bugs found by this run. They are fixed in the commit after the run, so `runs/haiku` replays
+identically only at commit `7cf18a7`, where it was produced (verified):
 - Grievance text written in the second person ("the manor court rejected your petition") leaked into
   petition event text.
 - A failed muster with no leader was fined against an arbitrary participant household (the lowest id).

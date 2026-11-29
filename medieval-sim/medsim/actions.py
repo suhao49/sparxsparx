@@ -103,7 +103,7 @@ def resolve_peasants(w: World, choices: dict[int, dict]):
             w.next_pet += 1
             merit = r.random() < 0.5
             m.petitions.append({"id": pid, "hh": hid, "cause": tgt, "merit": merit, "t": w.t, "text": text})
-            w.emit("PETITION", f"{label} petitioned the manor court: {text}.", hh=[hid], lord_knows=True,
+            w.emit("PETITION", f"{label} petitioned the manor court over an old grievance ({text}).", hh=[hid], lord_knows=True,
                    data={"petition": pid})
         elif a == "REFUSE_SERVICE":
             h.refused_service_until = w.t + 3
@@ -193,7 +193,7 @@ def lord_options(w: World) -> list[dict]:
                                 f"(now {m.rent_level:.2f}).", lv, "SET_RENT")
     for d in range(0, 4):
         if d != m.services_days:
-            add("SET_SERVICES", f"Require {d} days a week of labour service from villein tenants "
+            add("SET_SERVICES", f"Require {d} day{'s' if d != 1 else ''} a week of labour service from villein tenants "
                                 f"(now {m.services_days}).", d, "SET_SERVICES")
     for p in m.petitions[:4]:
         add("RULE_CASE", f"Rule for the tenant on petition #{p['id']} from {w.hh_label(p['hh'])} "
@@ -204,8 +204,9 @@ def lord_options(w: World) -> list[dict]:
         e = w.events[eid - 1]
         if not e["hh"]:
             continue
-        add("FINE", f"Fine lightly (6d) in the manor court for: {e['text']}", {"event": eid, "amount": 6}, f"FINE{eid}")
-        add("FINE", f"Fine heavily (24d) in the manor court for: {e['text']}", {"event": eid, "amount": 24}, f"FINE{eid}")
+        who = w.hh_label(e["hh"][0])
+        add("FINE", f"Fine {who} lightly (6d) in the manor court for: {e['text']}", {"event": eid, "amount": 6}, f"FINE{eid}")
+        add("FINE", f"Fine {who} heavily (24d) in the manor court for: {e['text']}", {"event": eid, "amount": 24}, f"FINE{eid}")
     add("CONCEDE", "Make a public concession: lower rents by a tenth and remit one day of weekly labour service.")
     if m.lord_coin >= 120 and m.crown_force_until < w.t:
         add("APPEAL_TO_CROWN", "Pay 120d to secure the sheriff's and the king's justices' support against "
@@ -281,7 +282,7 @@ def resolve_lord(w: World, chosen: list[dict]):
             else:
                 eid = w.emit("RULING", f"The manor court found against {w.hh_label(h.id)} on their petition "
                              f"({p['text']}).", hh=[h.id], knowers=allk, gossip=False)
-                w.add_grievance(h, "lord", eid, 0.25, "the manor court rejected your petition")
+                w.add_grievance(h, "lord", eid, 0.25, "the manor court rejected an earlier petition")
                 _bump(h, 0.08)
                 for x in act:
                     _bump(x, 0.01)
@@ -304,13 +305,13 @@ def resolve_lord(w: World, chosen: list[dict]):
                          gossip=False)
             burden = tgt["amount"] / max(6.0, h.coin + paid)
             w.add_grievance(h, "lord", eid, (0.35 if heavy else 0.12) + 0.2 * min(1.0, burden),
-                            "the manor court fined you " + ("heavily" if heavy else "") + f" ({ev['text']})")
+                            ("a heavy" if heavy else "a") + f" fine in the manor court ({ev['text']})")
             _bump(h, 0.12 if heavy else 0.05)
         elif a == "CONCEDE":
             m.rent_level = max(0.8, round(m.rent_level - 0.1, 2))
             m.services_days = max(0, m.services_days - 1)
             w.emit("CONCESSION", f"{m.lord_name} lowered rents to {m.rent_level:.2f} of the customary rate and "
-                   f"remitted a day of service ({m.services_days} days a week now).", knowers=allk, gossip=False)
+                   f"remitted a day of service ({m.services_days} day{'s' if m.services_days != 1 else ''} a week now).", knowers=allk, gossip=False)
             for h in act:
                 w.resolve_grievances(h, "lord", 0.5)
                 _bump(h, -0.12)
