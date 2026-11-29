@@ -1,0 +1,12 @@
+{
+ "seed": 11,
+ "start_year": 1380,
+ "months": 24,
+ "k_agents": 0,
+ "llm_roles": [
+  "lord"
+ ],
+ "scenario": "historical",
+ "fixed_rent": null,
+ "lord_info": "reeve"
+}

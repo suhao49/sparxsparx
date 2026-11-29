@@ -342,6 +342,8 @@ def reeve_report(w: World, since: int):
     stance = m.reeve_stance
     r = stream(w.seed, w.t, "reeve_report")
     act = w.active_households()
+    if m.lord_info == "perfect" and act:
+        return _perfect_report(w, since)
     if not m.reeve or not act:
         m.reeve_report = {"t": w.t, "lines": ["There is no reeve to report this quarter."]}
         return
@@ -375,3 +377,24 @@ def reeve_report(w: World, since: int):
     w.emit("REEVE_REPORT", f"Reeve {w.persons[m.reeve].name} made the quarterly report to the lord.",
            knowers=[LORD, reeve_hh], gossip=False, data={"stance": stance, "true_mood": round(true_mood, 3),
                                                          "reported_mood": round(rep, 3)})
+
+
+def _perfect_report(w: World, since: int):
+    """Control condition: the lord sees the true state, without the reeve's stance, noise or blind spots."""
+    m = w.manor
+    act = w.active_households()
+    true_mood = sum(h.unrest for h in act) / len(act)
+    mood = next(lbl for lim, lbl in MOOD if true_mood < lim)
+    hungry = sum(1 for h in act if h.hunger > 0.2)
+    off_types = ("REFUSE_SERVICE", "POACHED", "POACH_CAUGHT", "THEFT", "THEFT_CAUGHT", "RECRUIT",
+                 "MUSTER_FAILED", "WITHHOLD_PLEDGE", "STOLE")
+    offences = [e for e in w.events if e["t"] >= since and e["type"] in off_types]
+    worst = sorted(act, key=lambda h: -h.unrest)[:3]
+    lines = [f"True state of the village for the quarter ending {date_str(w.t)} (exact, from the simulation):",
+             f"- The village is {mood} (mean discontent {true_mood:.2f} on a 0-1 scale; above 0.5 is dangerous).",
+             f"- {hungry} households are short of food.",
+             "- Most discontented: " + ", ".join(f"{w.hh_label(h.id)} ({h.unrest:.2f})" for h in worst) + "."]
+    lines += [f"- {e['text']}" for e in offences[-8:]] or ["- No offences this quarter."]
+    m.reeve_report = {"t": w.t, "lines": lines}
+    w.emit("REEVE_REPORT", "The lord received a full account of the village.", knowers=[LORD], gossip=False,
+           data={"stance": "perfect", "true_mood": round(true_mood, 3), "reported_mood": round(true_mood, 3)})

@@ -106,6 +106,7 @@ class Manor:
     poll_tax_evaders: list = field(default_factory=list)
     fixed_rent: Optional[float] = None
     scenario: str = "historical"
+    lord_info: str = "reeve"  # "reeve": lord learns via the reeve's report; "perfect": true figures
     risings: int = 0
     plague_until: int = -1
     plague_rate: float = 0.0

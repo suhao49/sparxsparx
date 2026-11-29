@@ -83,6 +83,12 @@ Choose exactly ONE stance for your report; the details will follow from it.
 Answer with JSON only: {{"choice": "<option id>", "intent": "<one sentence in your own voice explaining why>"}}"""
 
 
+def _lord_sources(w: World) -> str:
+    if w.manor.lord_info == "perfect":
+        return "You have an exact account of the state of the village, given below in place of the reeve's report."
+    return "You do not see into your tenants' hearts: you know only what your ledgers, your court rolls and your reeve tell you."
+
+
 def lord_prompt(w: World, opts) -> str:
     m = w.manor
     act = w.active_households()
@@ -91,21 +97,28 @@ def lord_prompt(w: World, opts) -> str:
     court = [e for e in w.known_by(LORD, since=w.t - 6)
              if e["type"] not in ("BIRTH", "REEVE_REPORT", "SET_RENT", "SET_SERVICES")]
     court_lines = "\n".join(f"- ({date_str(e['t'])}) {e['text']}" for e in court[-12:]) or "- nothing"
-    pet = "\n".join(f"- #{p['id']} from {w.hh_label(p['hh'])}: {p['text']}" for p in m.petitions) or "- none"
+    def _cause(p):
+        c = p.get("cause")
+        return f" (the grievance dates from {date_str(w.events[c - 1]['t'])})" if isinstance(c, int) and 0 < c <= len(w.events) else ""
+    pet = "\n".join(f"- #{p['id']} from {w.hh_label(p['hh'])}: {p['text']}{_cause(p)}" for p in m.petitions) or "- none"
+    own = [e for e in w.known_by(LORD, since=w.t - 24, types=("SET_RENT", "SET_SERVICES", "CONCESSION", "APPEAL_TO_CROWN"))]
+    own_lines = "\n".join(f"- ({date_str(e['t'])}) {e['text']}" for e in own[-8:]) or "- none in the last two years"
     rep = "\n".join((m.reeve_report or {}).get("lines", ["No report yet."]))
     tenants = len(act)
     pop = w.population()
     return f"""You are {m.lord_name}, lord of the manor of {m.name}, England. It is {date_str(w.t)}.
-Your concerns are your income, your standing with your peers and the Crown, and order on your manor. You do not see into your tenants' hearts: you know only what your ledgers, your court rolls and your reeve tell you.
+Your concerns are your income, your standing with your peers and the Crown, and order on your manor. {_lord_sources(w)}
 Manor ledger: {m.lord_coin:.0f}d in your coffers. {tenants} tenant households, about {pop} souls.
 {terms(w)}
 Rent arrears:
 {arr_lines}
+Your own decisions on rents, services and order (last two years):
+{own_lines}
 Pending petitions to the manor court:
 {pet}
 Matters known to you and your steward (last six months):
 {court_lines}
-The reeve's last report:
+{"The account of the village:" if w.manor.lord_info == "perfect" else "The reeve's last report:"}
 {rep}
 
 Choose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.

@@ -80,11 +80,13 @@ def lord_policy(w: World, opts: list[dict]) -> list[str]:
     elif alarmed:
         take(_first(opts, "CONCEDE") if m.rent_level > 1.0 else _first(opts, "APPEAL_TO_CROWN"))
     # petitions: rule for tenant when the court has no stake (half of the time, deterministically)
+    ruled = 0
     for o in opts:
-        if o["action"] == "RULE_CASE":
+        if o["action"] == "RULE_CASE" and ruled < 2:
             verdict = "tenant" if (o["target"]["petition"] % 2 == 0) else "lord"
             if o["target"]["verdict"] == verdict:
                 take(o)
+                ruled += 1
     for o in opts:
         if o["action"] == "FINE" and o["target"]["amount"] == 6:
             take(o)

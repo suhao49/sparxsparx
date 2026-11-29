@@ -1,0 +1,57 @@
+{
+ "key": "t16571_lord",
+ "role": "lord",
+ "date": "December 1380",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is December 1380.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You do not see into your tenants' hearts: you know only what your ledgers, your court rolls and your reeve tell you.\nManor ledger: 2590d in your coffers. 32 tenant households, about 121 souls.\nRents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 9.9d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\nRent arrears:\n- none\nPending petitions to the manor court:\n- none\nMatters known to you and your steward (last six months):\n- (August 1380) The harvest was poor (about 2.9 bushels reaped for each sown); grain sells at 9.9d a bushel.\n- (September 1380) Nicholas atte Brook's household was caught poaching in the lord's park.\n- (October 1380) Stephen Webbe died, aged 47.\n- (October 1380) The lord took the best beast of Denise Webbe's household as heriot.\nThe reeve's last report:\nReeve Maud Bonde reports for the quarter ending September 1380:\n- The village is calm.\n- About 0 households are short of food.\n- No offences came to my notice.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 1.00).\nL2: Set rents at 0.90 times the customary rate from the next quarter day (now 1.00).\nL3: Set rents at 1.10 times the customary rate from the next quarter day (now 1.00).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 1.00).\nL5: Require 0 days a week of labour service from villein tenants (now 2).\nL6: Require 1 day a week of labour service from villein tenants (now 2).\nL7: Require 3 days a week of labour service from villein tenants (now 2).\nL8: Fine Nicholas atte Brook's household lightly (6d) in the manor court for: Nicholas atte Brook's household was caught poaching in the lord's park.\nL9: Fine Nicholas atte Brook's household heavily (24d) in the manor court for: Nicholas atte Brook's household was caught poaching in the lord's park.\nL10: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL11: Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year.\nL12: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 0.90 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.10 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 0 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 1 day a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L8",
+   "text": "Fine Nicholas atte Brook's household lightly (6d) in the manor court for: Nicholas atte Brook's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L9",
+   "text": "Fine Nicholas atte Brook's household heavily (24d) in the manor court for: Nicholas atte Brook's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L10",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L11",
+   "text": "Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year."
+  },
+  {
+   "id": "L12",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/lord/s12_reeve/responses/t16571_lord.json"
+}

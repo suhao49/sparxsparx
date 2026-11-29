@@ -64,7 +64,8 @@ class RunSource:
         if key in self.log:
             return self.log[key]
         if self.strict:
-            raise RuntimeError(f"replay: decision {key} missing from log")
+            raise RuntimeError(f"replay: decision {key} missing from log; the simulation has diverged from "
+                               f"the recorded run (code changed since it was produced?)")
         path = os.path.join(self.dir, "responses", key + ".json")
         if not os.path.exists(path):
             return None
@@ -89,6 +90,7 @@ class RunSource:
         rec = {"key": key, "t": item["t"], "date": date_str(item["t"]), "role": item["role"],
                "actor": item["actor"], "source": source, "choice": chosen, "intent": intent,
                "error": err, "raw": raw[:2000],
+               "meta": json.load(open(path[:-5] + ".meta.json")) if os.path.exists(path[:-5] + ".meta.json") else None,
                "options": {o["id"]: o["text"] for o in item["options"]}}
         self._append(rec)
         return rec
@@ -249,18 +251,29 @@ def event_hash(w: World) -> str:
 
 # ---- run directories -------------------------------------------------------
 def new_run(run_dir, seed, start_year, months, k_agents=3, llm_roles=ROLES, scenario="historical",
-            fixed_rent=None):
+            fixed_rent=None, lord_info="reeve"):
     os.makedirs(run_dir, exist_ok=True)
     cfg = {"seed": seed, "start_year": start_year, "months": months, "k_agents": k_agents,
-           "llm_roles": list(llm_roles), "scenario": scenario, "fixed_rent": fixed_rent}
+           "llm_roles": list(llm_roles), "scenario": scenario, "fixed_rent": fixed_rent,
+           "lord_info": lord_info, "code_version": _git_head()}
     with open(os.path.join(run_dir, "config.json"), "w") as f:
         json.dump(cfg, f, indent=1)
     return cfg
 
 
+def _git_head():
+    import subprocess
+    try:
+        return subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True,
+                              cwd=os.path.dirname(__file__), timeout=5).stdout.strip() or None
+    except Exception:
+        return None
+
+
 def build(cfg) -> World:
     w = generate(cfg["seed"], cfg["start_year"])
     w.manor.scenario = cfg.get("scenario", "historical")
+    w.manor.lord_info = cfg.get("lord_info", "reeve")
     if cfg.get("fixed_rent") is not None:
         w.manor.fixed_rent = cfg["fixed_rent"]
         w.manor.rent_level = cfg["fixed_rent"]
@@ -320,8 +333,9 @@ def write_db(run_dir, eng):
     con.close()
 
 
-def headless(seed, start_year, months, scenario="historical", fixed_rent=None):
-    cfg = {"seed": seed, "start_year": start_year, "months": months, "scenario": scenario, "fixed_rent": fixed_rent}
+def headless(seed, start_year, months, scenario="historical", fixed_rent=None, lord_info="reeve"):
+    cfg = {"seed": seed, "start_year": start_year, "months": months, "scenario": scenario,
+           "fixed_rent": fixed_rent, "lord_info": lord_info}
     w = build(cfg)
     eng = Engine(w, PolicySource())
     eng.run(w.t + months)

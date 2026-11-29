@@ -9,5 +9,6 @@
   "peasant"
  ],
  "scenario": "historical",
- "fixed_rent": null
+ "fixed_rent": null,
+ "code_version": "7cf18a7"
 }

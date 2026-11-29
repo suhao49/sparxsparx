@@ -1,0 +1,81 @@
+{
+ "key": "t16577_lord",
+ "role": "lord",
+ "date": "June 1381",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is June 1381.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You have an exact account of the state of the village, given below in place of the reeve's report.\nManor ledger: 3540d in your coffers. 31 tenant households, about 121 souls.\nRents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 9.9d a bushel; a day's labour pays about 1.5d (the king's statute caps wages).\nRent arrears:\n- Gilbert Ward's household: 30d\n- John Mason's household: 29d\n- Laurence Skinner's household: 15d\nPending petitions to the manor court:\n- #8 from Reginald Pecche's household: the lord raised the rents\n- #9 from Felicia Tanner's household: the lord raised the rents\n- #10 from Maud Bonde's household: the lord raised the rents\n- #11 from John Mason's household: the lord raised the rents\n- #12 from Amice Hobbe's household: the lord raised the rents\n- #13 from Simon Freman's household: the lord raised the rents\n- #14 from Roger Shepherd's household: the lord raised the rents\n- #15 from Denise Webbe's household: the lord raised the rents\n- #16 from Alan Hayward's household: the manor court rejected an earlier petition\n- #17 from Laurence Gardiner's household: the manor court rejected an earlier petition\n- #18 from Martin Brewster's household: the manor court rejected an earlier petition\nMatters known to you and your steward (last six months):\n- (March 1381) The manor court found against Alan Hayward's household on their petition (the lord raised the rents).\n- (March 1381) The manor court found against Laurence Gardiner's household on their petition (the lord raised the rents).\n- (March 1381) The manor court found against Martin Brewster's household on their petition (the lord raised the rents).\n- (March 1381) Alan Hayward's household petitioned the manor court over an old grievance (the manor court rejected an earlier petition).\n- (March 1381) Laurence Gardiner's household petitioned the manor court over an old grievance (the manor court rejected an earlier petition).\n- (March 1381) Martin Brewster's household petitioned the manor court over an old grievance (the manor court rejected an earlier petition).\n- (May 1381) Amice Hobbe died, aged 42.\n- (May 1381) The Hobbe household died out; its half holding stands empty.\n- (June 1381) News comes from the market: the commons of Essex and Kent have risen, burned manor records, and marched on London.\n- (June 1381) John Mason's household could pay only 1d of its 30d rent; arrears now 29d.\n- (June 1381) Gilbert Ward's household could pay only 0d of its 30d rent; arrears now 30d.\n- (June 1381) Laurence Skinner's household could pay only 0d of its 15d rent; arrears now 15d.\nThe account of the village:\nTrue state of the village for the quarter ending March 1381 (exact, from the simulation):\n- The village is grumbling (mean discontent 0.25 on a 0-1 scale; above 0.5 is dangerous).\n- 0 households are short of food.\n- Most discontented: Gilbert Ward's household (0.37), Martin Brewster's household (0.34), Laurence Gardiner's household (0.33).\n- Felicia Tanner's household poached in the lord's park without being caught.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 1.00).\nL2: Set rents at 0.90 times the customary rate from the next quarter day (now 1.00).\nL3: Set rents at 1.10 times the customary rate from the next quarter day (now 1.00).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 1.00).\nL5: Require 0 days a week of labour service from villein tenants (now 2).\nL6: Require 1 day a week of labour service from villein tenants (now 2).\nL7: Require 3 days a week of labour service from villein tenants (now 2).\nL8: Rule for the tenant on petition #8 from Reginald Pecche's household (\"the lord raised the rents\").\nL9: Rule for the lord on petition #8 from Reginald Pecche's household.\nL10: Rule for the tenant on petition #9 from Felicia Tanner's household (\"the lord raised the rents\").\nL11: Rule for the lord on petition #9 from Felicia Tanner's household.\nL12: Rule for the tenant on petition #10 from Maud Bonde's household (\"the lord raised the rents\").\nL13: Rule for the lord on petition #10 from Maud Bonde's household.\nL14: Rule for the tenant on petition #11 from John Mason's household (\"the lord raised the rents\").\nL15: Rule for the lord on petition #11 from John Mason's household.\nL16: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL17: Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year.\nL18: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 0.90 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.10 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 0 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 1 day a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L8",
+   "text": "Rule for the tenant on petition #8 from Reginald Pecche's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L9",
+   "text": "Rule for the lord on petition #8 from Reginald Pecche's household."
+  },
+  {
+   "id": "L10",
+   "text": "Rule for the tenant on petition #9 from Felicia Tanner's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L11",
+   "text": "Rule for the lord on petition #9 from Felicia Tanner's household."
+  },
+  {
+   "id": "L12",
+   "text": "Rule for the tenant on petition #10 from Maud Bonde's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L13",
+   "text": "Rule for the lord on petition #10 from Maud Bonde's household."
+  },
+  {
+   "id": "L14",
+   "text": "Rule for the tenant on petition #11 from John Mason's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L15",
+   "text": "Rule for the lord on petition #11 from John Mason's household."
+  },
+  {
+   "id": "L16",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L17",
+   "text": "Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year."
+  },
+  {
+   "id": "L18",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/lord/s12_perfect/responses/t16577_lord.json"
+}

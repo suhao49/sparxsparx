@@ -42,6 +42,53 @@ given response path. Invalid or malformed responses fall back to the code policy
 python3 -m medsim replay runs/demo
 ```
 
+### Answering decisions with a CLI model (`claude -p` or Codex)
+
+```bash
+python3 -m medsim drive runs/demo --backend codex --model gpt-6-luna --parallel 4
+```
+
+```bash
+python3 -m medsim drive runs/demo --backend claude --model claude-haiku-5-5
+```
+
+`drive` loops `step` → answer every pending request in parallel → `step` until the run completes
+(`medsim/bridge.py`).
+
+- **Isolation.** Each call runs in an empty temporary directory, so the model cannot read the project,
+  the logs or other agents' requests.
+- **Codex.** Uses `codex exec --model M --sandbox read-only --skip-git-repo-check --ephemeral
+  --output-schema S -o OUT -`, with the prompt on stdin.
+- **Claude.** Uses `claude -p --model M --tools "" --strict-mcp-config --no-session-persistence
+  --output-format json --json-schema S`.
+- **Answers.** The JSON schema lists only the legal option ids, so a schema-valid answer is always legal.
+- **Logging.** Each call's backend, model, exit code and duration are kept in
+  `responses/<key>.meta.json` and copied into `decisions.jsonl`.
+- **Failures.** If every call in a round fails (CLI missing, not logged in, network), `drive` deletes
+  that round's answers and stops. It does not let the run quietly turn into a code-policy run.
+- **Extra flags.** `--extra ARG` (repeatable) passes further flags to the CLI, for example a reasoning-effort
+  override. That key is not confirmed in the Codex docs, so none is set by default.
+- **Auth.** `codex exec` reuses saved CLI login, or reads `CODEX_API_KEY`.
+- **Tested** only against stub executables (`tests/test_bridge.py`). Codex is not installed or logged in
+  here, and no live `claude -p` calls were made.
+
+Codex model ids, per the Codex models page, which has no publication date:
+
+| Model id | Description on the page |
+|---|---|
+| `gpt-6.2-astra` | Recommended for demanding work |
+| `gpt-6.2-sol` | Recommended for everyday coding |
+| `gpt-6-astra` | Also available |
+| `gpt-6.1-sol` | Close to GPT-6 Astra at lower cost |
+| `gpt-6.1-terra` | Fast, efficient; needs CLI ≥ 0.159.0 |
+| `gpt-6-luna` | Most efficient, for high-volume tasks; the default here |
+
+- **Luna access** differs by plan. On Free and Go it is chosen in the desktop app; on Enterprise and Edu
+  an admin must enable it. With an API key, availability follows the API organisation.
+- **Retired models:** `gpt-5.4`, `gpt-5.4-mini`, `gpt-5.3-codex-spark`, and `gpt-5.5` with ChatGPT sign-in.
+- **Possible doc inconsistency:** the page names `gpt-6-sol` as a replacement, but that id is not in its
+  model list.
+
 ```bash
 python3 -m medsim phase1 --runs 30 --years 60
 ```
@@ -56,12 +103,12 @@ python3 -m pytest -q tests
 
 | Exit criterion (PLAN §8) | Result | Pass |
 |---|---|---|
-| Life expectancy at birth of 25–35 | 32.5–32.8 mean across scenarios (single runs 28.8–38.6) | Yes (means) |
-| Population trend ±1%/yr outside shocks | Baseline +0.05%/yr (range −0.89 to +0.43); historical −0.79%/yr (post-plague decline) | Yes |
+| Life expectancy at birth of 25–35 | 32.4–33.2 mean across scenarios (single runs 25.7–40.5) | Yes (means) |
+| Population trend ±1%/yr outside shocks | Baseline +0.06%/yr (range −0.42 to +0.51); historical −0.86%/yr (post-plague decline) | Yes |
 | Village extinction < 1% of runs | 0 of 150 | Yes |
 | Determinism (same seed → identical event log) | Identical hash; also tested in `tests/` | Yes |
-| Rare risings at baseline | Baseline 0.61 per 50 years; under stress 2.28 per 50 years (12d poll tax and commission every 2 years) | Yes |
-| Doubling rent raises unrest and resistance | Rent 2.0 vs 1.0: mean unrest 0.139 vs 0.112, risings 1.47 vs 0.78 per 50 years, flights 12.0 vs 10.1 per run. Total resistance events per year flat (25.3 vs 25.5) | Partial |
+| Rare risings at baseline | Baseline 0.64 per 50 years; under stress 2.53 per 50 years (12d poll tax and commission every 2 years) | Yes |
+| Doubling rent raises unrest and resistance | Rent 2.0 vs 1.0: mean unrest 0.137 vs 0.113, risings 1.67 vs 0.78 per 50 years, flights 11.7 vs 10.6 per run. Total resistance events per year flat (25.1 vs 25.8) | Partial |
 
 The total resistance count is dominated by poaching driven by hunger, which does not respond to rent.
 The rent signal shows up in unrest, flight and risings, but not in the aggregate count.
@@ -104,6 +151,57 @@ reported news fact, and the checker now accepts keywords that appear in that yea
 found two errors the checker cannot detect:
 1. Fines from July 1381 are placed in June.
 2. The grievance quoted in a petition ("the lord raised the rents") is retold as a new rent rise.
+
+### Lord experiment: Haiku lord vs code lord, reeve's report vs perfect information ([results/lord_experiment.md](results/lord_experiment.md))
+
+**Setup**
+- Seeds 11, 12 and 13, January 1380 – December 1381.
+- Only the lord is a model (Haiku subagents); the reeve and all peasants use code policies.
+- `lord_info=reeve`: the lord sees the reeve's report, with its stance, noise and blind spots.
+- `lord_info=perfect`: the lord sees the true mean unrest, the most discontented households and every
+  offence.
+- 6 model runs, 60 lord decisions, 0 invalid answers, all 6 replay identically.
+
+Code lord changes made for this experiment: it now rules on at most 2 petitions per turn. Before,
+rulings filled all 4 of its choices and it never fined anyone. Phase 1 above was re-run with this
+change.
+
+| Mean of 3 seeds | Haiku, reeve | Haiku, perfect | Code lord (either) |
+|---|---|---|---|
+| Rent level at the end | 0.97 | 0.97 | 1.15 |
+| Labour days per week at the end | 0.0 | 0.67 | 2.0 |
+| Concessions | 2.33 | 1.33 | 0 |
+| Appeals to the Crown | 1.0 (every run, after the June 1381 news) | 1.0 | 0 |
+| Petitions ruled for tenant / for lord | 0.67 / 10.3 | 2.33 / 9.0 | 7 / 7 |
+| Fines | 4.7 | 5.0 | 7.0 |
+| Lord's coin at the end | 4,412d | 4,470d | 4,777d |
+| Mean unrest | 0.16 | 0.18 | 0.18 |
+| Risings | 0 | 0 | 0 |
+
+What this shows:
+- **The Haiku lord is clearly different from the code lord.** It responds to the 1381 news by buying the
+  sheriff's support and making concessions, and ends with lower rents and less labour service. It also
+  rules against petitioners far more often, and gives up about 7% of its income.
+- **Village outcomes barely change.** Mean unrest and failed musters are about the same, and there were
+  no risings in any condition.
+- **Reeve's report vs perfect information:** with the true state, Haiku conceded less and ruled for
+  tenants more often. With 3 seeds this is a hint, not a result.
+- **The code lord ignores what it is told.** It reacts only to the words "angry" or "revolt" in the report,
+  which never appeared. Its two conditions are therefore identical, and it is not a fair baseline for
+  information effects.
+
+**Prompt bug found.** Several Haiku lords rejected petitions saying "I never raised the rents". The lord
+prompt left out the lord's own past rent and service decisions, so it could not know. The prompt now
+lists those decisions from the last two years and gives the date each petition's grievance arose.
+Prompts are not part of the event log, so the recorded runs still replay identically. The experiment
+should be re-run with the corrected prompt before its rulings data is trusted.
+
+**Subagent side effects.** In 5 of these 60 subagents (and 3 of the 52 in the first run), the Haiku agent
+made an unrequested tool call, even with a "Read once, Write once" instruction:
+- `interrupt_session` twice and `create_session` once; the permission classifier denied all of them.
+- `list_triggers` and `read_documentation`, both read-only.
+
+None changed anything, but it is a reason to use the CLI bridge with tools disabled for real runs.
 
 ### Observed problems
 

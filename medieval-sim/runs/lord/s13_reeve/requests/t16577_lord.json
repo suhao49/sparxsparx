@@ -1,0 +1,97 @@
+{
+ "key": "t16577_lord",
+ "role": "lord",
+ "date": "June 1381",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is June 1381.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You do not see into your tenants' hearts: you know only what your ledgers, your court rolls and your reeve tell you.\nManor ledger: 3487d in your coffers. 32 tenant households, about 124 souls.\nRents stand at 1.00 times the customary rate; villeins owe 1 days a week of labour service on the demesne. Grain sells at 10.5d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\nRent arrears:\n- Alan Gardiner's household: 30d\n- Margaret Walshe's household: 30d\n- Thomas Godwin's household: 30d\n- Alan Sawyer's household: 24d\n- Martin Baker's household: 24d\n- Geoffrey Smith's household: 15d\n- Alan Cooper's household: 15d\n- Walter Herring's household: 15d\nPending petitions to the manor court:\n- #9 from Adam Bonde's household: the lord raised the rents\n- #10 from Geoffrey Smith's household: the lord raised the rents\n- #11 from Martin atte Wode's household: the lord raised the rents\n- #12 from Henry Fletcher's household: the lord raised the rents\n- #13 from Richard Skinner's household: the manor court rejected an earlier petition\n- #14 from Alan Brown's household: the manor court rejected an earlier petition\n- #15 from Margaret Walshe's household: the manor court rejected an earlier petition\nMatters known to you and your steward (last six months):\n- (March 1381) Alan Brown's household petitioned the manor court over an old grievance (the manor court rejected an earlier petition).\n- (March 1381) Margaret Walshe's household petitioned the manor court over an old grievance (the manor court rejected an earlier petition).\n- (June 1381) News comes from the market: the commons of Essex and Kent have risen, burned manor records, and marched on London.\n- (June 1381) Walter Herring's household could pay only 0d of its 15d rent; arrears now 15d.\n- (June 1381) Thomas Godwin's household could pay only 0d of its 15d rent; arrears now 30d.\n- (June 1381) Martin Baker's household could pay only 6d of its 30d rent; arrears now 24d.\n- (June 1381) Alan Cooper's household could pay only 0d of its 15d rent; arrears now 15d.\n- (June 1381) Margaret Walshe's household could pay only 0d of its 30d rent; arrears now 30d.\n- (June 1381) Alan Gardiner's household could pay only 0d of its 15d rent; arrears now 30d.\n- (June 1381) Geoffrey Smith's household could pay only 0d of its 15d rent; arrears now 15d.\n- (June 1381) Geoffrey Bolt's household could pay only 0d of its 6d rent; arrears now 6d.\n- (June 1381) Alan Sawyer's household could pay only 6d of its 30d rent; arrears now 24d.\nThe reeve's last report:\nReeve Thomas Godwin reports for the quarter ending March 1381:\n- The village is grumbling.\n- About 2 households are short of food.\n- No offences came to my notice.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 1.00).\nL2: Set rents at 0.90 times the customary rate from the next quarter day (now 1.00).\nL3: Set rents at 1.10 times the customary rate from the next quarter day (now 1.00).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 1.00).\nL5: Require 0 days a week of labour service from villein tenants (now 1).\nL6: Require 2 days a week of labour service from villein tenants (now 1).\nL7: Require 3 days a week of labour service from villein tenants (now 1).\nL8: Rule for the tenant on petition #9 from Adam Bonde's household (\"the lord raised the rents\").\nL9: Rule for the lord on petition #9 from Adam Bonde's household.\nL10: Rule for the tenant on petition #10 from Geoffrey Smith's household (\"the lord raised the rents\").\nL11: Rule for the lord on petition #10 from Geoffrey Smith's household.\nL12: Rule for the tenant on petition #11 from Martin atte Wode's household (\"the lord raised the rents\").\nL13: Rule for the lord on petition #11 from Martin atte Wode's household.\nL14: Rule for the tenant on petition #12 from Henry Fletcher's household (\"the lord raised the rents\").\nL15: Rule for the lord on petition #12 from Henry Fletcher's household.\nL16: Fine Thomas Godwin's household lightly (6d) in the manor court for: Thomas Godwin's household could pay only 0d of its 15d rent; arrears now 30d.\nL17: Fine Thomas Godwin's household heavily (24d) in the manor court for: Thomas Godwin's household could pay only 0d of its 15d rent; arrears now 30d.\nL18: Fine Alan Gardiner's household lightly (6d) in the manor court for: Alan Gardiner's household could pay only 0d of its 15d rent; arrears now 30d.\nL19: Fine Alan Gardiner's household heavily (24d) in the manor court for: Alan Gardiner's household could pay only 0d of its 15d rent; arrears now 30d.\nL20: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL21: Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year.\nL22: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 0.90 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.10 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 0 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 2 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L8",
+   "text": "Rule for the tenant on petition #9 from Adam Bonde's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L9",
+   "text": "Rule for the lord on petition #9 from Adam Bonde's household."
+  },
+  {
+   "id": "L10",
+   "text": "Rule for the tenant on petition #10 from Geoffrey Smith's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L11",
+   "text": "Rule for the lord on petition #10 from Geoffrey Smith's household."
+  },
+  {
+   "id": "L12",
+   "text": "Rule for the tenant on petition #11 from Martin atte Wode's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L13",
+   "text": "Rule for the lord on petition #11 from Martin atte Wode's household."
+  },
+  {
+   "id": "L14",
+   "text": "Rule for the tenant on petition #12 from Henry Fletcher's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L15",
+   "text": "Rule for the lord on petition #12 from Henry Fletcher's household."
+  },
+  {
+   "id": "L16",
+   "text": "Fine Thomas Godwin's household lightly (6d) in the manor court for: Thomas Godwin's household could pay only 0d of its 15d rent; arrears now 30d."
+  },
+  {
+   "id": "L17",
+   "text": "Fine Thomas Godwin's household heavily (24d) in the manor court for: Thomas Godwin's household could pay only 0d of its 15d rent; arrears now 30d."
+  },
+  {
+   "id": "L18",
+   "text": "Fine Alan Gardiner's household lightly (6d) in the manor court for: Alan Gardiner's household could pay only 0d of its 15d rent; arrears now 30d."
+  },
+  {
+   "id": "L19",
+   "text": "Fine Alan Gardiner's household heavily (24d) in the manor court for: Alan Gardiner's household could pay only 0d of its 15d rent; arrears now 30d."
+  },
+  {
+   "id": "L20",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L21",
+   "text": "Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year."
+  },
+  {
+   "id": "L22",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/lord/s13_reeve/responses/t16577_lord.json"
+}

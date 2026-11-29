@@ -1,0 +1,85 @@
+{
+ "key": "t16583_lord",
+ "role": "lord",
+ "date": "December 1381",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is December 1381.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You have an exact account of the state of the village, given below in place of the reeve's report.\nManor ledger: 4386d in your coffers. 31 tenant households, about 122 souls.\nRents stand at 1.00 times the customary rate; villeins owe 1 days a week of labour service on the demesne. Grain sells at 4.4d a bushel; a day's labour pays about 1.5d (the king's statute caps wages).\nRent arrears:\n- Gilbert Ward's household: 30d\n- John Mason's household: 29d\n- Laurence Skinner's household: 15d\nPending petitions to the manor court:\n- #10 from Maud Bonde's household: the lord raised the rents\n- #12 from Amice Hobbe's household: the lord raised the rents\n- #13 from Simon Freman's household: the lord raised the rents\n- #14 from Roger Shepherd's household: the lord raised the rents\n- #15 from Denise Webbe's household: the lord raised the rents\n- #16 from Alan Hayward's household: the manor court rejected an earlier petition\n- #17 from Laurence Gardiner's household: the manor court rejected an earlier petition\n- #18 from Martin Brewster's household: the manor court rejected an earlier petition\n- #19 from Christina Dyer's household: a fine in the manor court (Christina Dyer's household was caught poaching in the lord's park.)\n- #20 from Alan Fowler's household: the lord raised the rents\n- #21 from Martin Long's household: the lord raised the rents\n- #22 from John Mason's household: the lord raised the rents\n- #23 from Robert Sawyer's household: the lord raised the rents\n- #24 from Adam Thatcher's household: the lord raised the rents\n- #25 from Felicia atte Wode's household: the lord raised the rents\n- #26 from Reginald Fuller's household: the lord raised the rents\n- #27 from Alan Miller's household: the lord raised the rents\nMatters known to you and your steward (last six months):\n- (September 1381) The manor court found against Felicia Tanner's household on their petition (the lord raised the rents).\n- (September 1381) Alan Fowler's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (September 1381) Martin Long's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (September 1381) John Mason's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (September 1381) Robert Sawyer's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (September 1381) Adam Thatcher's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (September 1381) Felicia atte Wode's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (September 1381) Reginald Fuller's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (September 1381) Alan Miller's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (September 1381) An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing.\n- (September 1381) Edith Roper died, aged 47.\n- (September 1381) The lord took the best beast of Philip Roper's household as heriot.\nThe account of the village:\nTrue state of the village for the quarter ending September 1381 (exact, from the simulation):\n- The village is calm (mean discontent 0.18 on a 0-1 scale; above 0.5 is dangerous).\n- 0 households are short of food.\n- Most discontented: Gilbert Ward's household (0.80), John Mason's household (0.37), Reginald Pecche's household (0.25).\n- An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing.\n- Laurence Pain's household poached in the lord's park without being caught.\n- An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 1.00).\nL2: Set rents at 0.90 times the customary rate from the next quarter day (now 1.00).\nL3: Set rents at 1.10 times the customary rate from the next quarter day (now 1.00).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 1.00).\nL5: Require 0 days a week of labour service from villein tenants (now 1).\nL6: Require 2 days a week of labour service from villein tenants (now 1).\nL7: Require 3 days a week of labour service from villein tenants (now 1).\nL8: Rule for the tenant on petition #10 from Maud Bonde's household (\"the lord raised the rents\").\nL9: Rule for the lord on petition #10 from Maud Bonde's household.\nL10: Rule for the tenant on petition #12 from Amice Hobbe's household (\"the lord raised the rents\").\nL11: Rule for the lord on petition #12 from Amice Hobbe's household.\nL12: Rule for the tenant on petition #13 from Simon Freman's household (\"the lord raised the rents\").\nL13: Rule for the lord on petition #13 from Simon Freman's household.\nL14: Rule for the tenant on petition #14 from Roger Shepherd's household (\"the lord raised the rents\").\nL15: Rule for the lord on petition #14 from Roger Shepherd's household.\nL16: Fine Gilbert Ward's household lightly (6d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing.\nL17: Fine Gilbert Ward's household heavily (24d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing.\nL18: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL19: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 0.90 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.10 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 0 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 2 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L8",
+   "text": "Rule for the tenant on petition #10 from Maud Bonde's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L9",
+   "text": "Rule for the lord on petition #10 from Maud Bonde's household."
+  },
+  {
+   "id": "L10",
+   "text": "Rule for the tenant on petition #12 from Amice Hobbe's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L11",
+   "text": "Rule for the lord on petition #12 from Amice Hobbe's household."
+  },
+  {
+   "id": "L12",
+   "text": "Rule for the tenant on petition #13 from Simon Freman's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L13",
+   "text": "Rule for the lord on petition #13 from Simon Freman's household."
+  },
+  {
+   "id": "L14",
+   "text": "Rule for the tenant on petition #14 from Roger Shepherd's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L15",
+   "text": "Rule for the lord on petition #14 from Roger Shepherd's household."
+  },
+  {
+   "id": "L16",
+   "text": "Fine Gilbert Ward's household lightly (6d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing."
+  },
+  {
+   "id": "L17",
+   "text": "Fine Gilbert Ward's household heavily (24d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing."
+  },
+  {
+   "id": "L18",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L19",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/lord/s12_perfect/responses/t16583_lord.json"
+}

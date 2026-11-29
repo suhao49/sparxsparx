@@ -1,0 +1,117 @@
+{
+ "key": "t16583_lord",
+ "role": "lord",
+ "date": "December 1381",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is December 1381.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You do not see into your tenants' hearts: you know only what your ledgers, your court rolls and your reeve tell you.\nManor ledger: 4387d in your coffers. 32 tenant households, about 126 souls.\nRents stand at 1.00 times the customary rate; villeins owe 0 days a week of labour service on the demesne. Grain sells at 8.0d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\nRent arrears:\n- Alan Gardiner's household: 30d\n- Margaret Walshe's household: 30d\n- Thomas Godwin's household: 30d\n- Alan Sawyer's household: 24d\n- Martin Baker's household: 24d\n- Geoffrey Smith's household: 15d\n- Alan Cooper's household: 15d\n- Walter Herring's household: 15d\nPending petitions to the manor court:\n- #14 from Alan Brown's household: the manor court rejected an earlier petition\n- #17 from Reginald Fuller's household: the lord raised the rents\n- #18 from Laurence Hulle's household: the lord raised the rents\n- #19 from Adam Fowler's household: the lord raised the rents\n- #20 from Emma Dyer's household: the lord raised the rents\n- #21 from Martin Baker's household: the lord raised the rents\n- #22 from Simon Coke's household: the lord raised the rents\n- #23 from Thomas atte Grene's household: the lord raised the rents\n- #24 from Alice Thatcher's household: the lord raised the rents\n- #25 from Martin atte Wode's household: the manor court rejected an earlier petition\n- #26 from Geoffrey Smith's household: the manor court rejected an earlier petition\nMatters known to you and your steward (last six months):\n- (August 1381) Emma Dyer's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (August 1381) Martin Baker's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (August 1381) Simon Coke's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (August 1381) Thomas atte Grene's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (August 1381) Alice Thatcher's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (August 1381) Martin atte Wode's household petitioned the manor court over an old grievance (the manor court rejected an earlier petition).\n- (September 1381) The manor court found for Richard Skinner's household on their petition (the manor court rejected an earlier petition).\n- (September 1381) The manor court found for Margaret Walshe's household on their petition (the manor court rejected an earlier petition).\n- (September 1381) The manor court fined Osbert Wright's household 6d (lightly) for: Osbert Wright's household was caught poaching in the lord's park.\n- (September 1381) Geoffrey Smith's household petitioned the manor court over an old grievance (the manor court rejected an earlier petition).\n- (September 1381) Walter Herring's household was caught poaching in the lord's park.\n- (September 1381) An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing.\nThe reeve's last report:\nReeve Thomas Godwin reports for the quarter ending September 1381:\n- The village is calm.\n- About 0 households are short of food.\n- No offences of note came to my notice.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 1.00).\nL2: Set rents at 0.90 times the customary rate from the next quarter day (now 1.00).\nL3: Set rents at 1.10 times the customary rate from the next quarter day (now 1.00).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 1.00).\nL5: Require 1 day a week of labour service from villein tenants (now 0).\nL6: Require 2 days a week of labour service from villein tenants (now 0).\nL7: Require 3 days a week of labour service from villein tenants (now 0).\nL8: Rule for the tenant on petition #14 from Alan Brown's household (\"the manor court rejected an earlier petition\").\nL9: Rule for the lord on petition #14 from Alan Brown's household.\nL10: Rule for the tenant on petition #17 from Reginald Fuller's household (\"the lord raised the rents\").\nL11: Rule for the lord on petition #17 from Reginald Fuller's household.\nL12: Rule for the tenant on petition #18 from Laurence Hulle's household (\"the lord raised the rents\").\nL13: Rule for the lord on petition #18 from Laurence Hulle's household.\nL14: Rule for the tenant on petition #19 from Adam Fowler's household (\"the lord raised the rents\").\nL15: Rule for the lord on petition #19 from Adam Fowler's household.\nL16: Fine Alan Gardiner's household lightly (6d) in the manor court for: Alan Gardiner's household could pay only 0d of its 15d rent; arrears now 30d.\nL17: Fine Alan Gardiner's household heavily (24d) in the manor court for: Alan Gardiner's household could pay only 0d of its 15d rent; arrears now 30d.\nL18: Fine Rose Pain's household lightly (6d) in the manor court for: Rose Pain's household was caught poaching in the lord's park.\nL19: Fine Rose Pain's household heavily (24d) in the manor court for: Rose Pain's household was caught poaching in the lord's park.\nL20: Fine Thomas Godwin's household lightly (6d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 2 households and came to nothing.\nL21: Fine Thomas Godwin's household heavily (24d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 2 households and came to nothing.\nL22: Fine Walter Herring's household lightly (6d) in the manor court for: Walter Herring's household was caught poaching in the lord's park.\nL23: Fine Walter Herring's household heavily (24d) in the manor court for: Walter Herring's household was caught poaching in the lord's park.\nL24: Fine Alan Gardiner's household lightly (6d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing.\nL25: Fine Alan Gardiner's household heavily (24d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing.\nL26: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL27: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 0.90 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.10 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 1 day a week of labour service from villein tenants (now 0)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 2 days a week of labour service from villein tenants (now 0)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 0)."
+  },
+  {
+   "id": "L8",
+   "text": "Rule for the tenant on petition #14 from Alan Brown's household (\"the manor court rejected an earlier petition\")."
+  },
+  {
+   "id": "L9",
+   "text": "Rule for the lord on petition #14 from Alan Brown's household."
+  },
+  {
+   "id": "L10",
+   "text": "Rule for the tenant on petition #17 from Reginald Fuller's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L11",
+   "text": "Rule for the lord on petition #17 from Reginald Fuller's household."
+  },
+  {
+   "id": "L12",
+   "text": "Rule for the tenant on petition #18 from Laurence Hulle's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L13",
+   "text": "Rule for the lord on petition #18 from Laurence Hulle's household."
+  },
+  {
+   "id": "L14",
+   "text": "Rule for the tenant on petition #19 from Adam Fowler's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L15",
+   "text": "Rule for the lord on petition #19 from Adam Fowler's household."
+  },
+  {
+   "id": "L16",
+   "text": "Fine Alan Gardiner's household lightly (6d) in the manor court for: Alan Gardiner's household could pay only 0d of its 15d rent; arrears now 30d."
+  },
+  {
+   "id": "L17",
+   "text": "Fine Alan Gardiner's household heavily (24d) in the manor court for: Alan Gardiner's household could pay only 0d of its 15d rent; arrears now 30d."
+  },
+  {
+   "id": "L18",
+   "text": "Fine Rose Pain's household lightly (6d) in the manor court for: Rose Pain's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L19",
+   "text": "Fine Rose Pain's household heavily (24d) in the manor court for: Rose Pain's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L20",
+   "text": "Fine Thomas Godwin's household lightly (6d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 2 households and came to nothing."
+  },
+  {
+   "id": "L21",
+   "text": "Fine Thomas Godwin's household heavily (24d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 2 households and came to nothing."
+  },
+  {
+   "id": "L22",
+   "text": "Fine Walter Herring's household lightly (6d) in the manor court for: Walter Herring's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L23",
+   "text": "Fine Walter Herring's household heavily (24d) in the manor court for: Walter Herring's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L24",
+   "text": "Fine Alan Gardiner's household lightly (6d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing."
+  },
+  {
+   "id": "L25",
+   "text": "Fine Alan Gardiner's household heavily (24d) in the manor court for: An attempt to rouse the village (led by no clear leader) gathered only 1 household and came to nothing."
+  },
+  {
+   "id": "L26",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L27",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/lord/s13_reeve/responses/t16583_lord.json"
+}

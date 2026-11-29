@@ -2,6 +2,7 @@
 
   python -m medsim new RUN --seed 7 --start 1380 --months 24 [--agents 3] [--roles lord,reeve,peasant]
   python -m medsim step RUN          # simulate until the next pending model decision (or the end)
+  python -m medsim drive RUN --backend codex|claude [--model M]   # answer pending decisions via a CLI
   python -m medsim replay RUN        # strict replay from the decision log; no model calls
   python -m medsim narrate RUN YEAR  # write a narration request for one year
   python -m medsim check RUN YEAR    # check a narration against the event log
@@ -27,6 +28,14 @@ def main(argv=None):
     n.add_argument("--agents", type=int, default=3)
     n.add_argument("--roles", default="lord,reeve,peasant")
     n.add_argument("--scenario", default="historical")
+    n.add_argument("--lord-info", default="reeve", choices=["reeve", "perfect"])
+    d = sub.add_parser("drive")
+    d.add_argument("run")
+    d.add_argument("--backend", choices=["codex", "claude"], default="codex")
+    d.add_argument("--model", default=None)
+    d.add_argument("--parallel", type=int, default=4)
+    d.add_argument("--timeout", type=int, default=300)
+    d.add_argument("--extra", action="append", default=[], help="extra CLI argument passed through (repeatable)")
     for c in ("step", "replay", "report"):
         sub.add_parser(c).add_argument("run")
     for c in ("narrate", "check"):
@@ -40,8 +49,11 @@ def main(argv=None):
 
     if a.cmd == "new":
         roles = [r for r in a.roles.split(",") if r]
-        cfg = engine.new_run(a.run, a.seed, a.start, a.months, a.agents, roles, a.scenario)
+        cfg = engine.new_run(a.run, a.seed, a.start, a.months, a.agents, roles, a.scenario, lord_info=a.lord_info)
         print(json.dumps(cfg))
+    elif a.cmd == "drive":
+        from . import bridge
+        bridge.drive(a.run, a.backend, a.model, a.parallel, a.timeout, extra=a.extra)
     elif a.cmd == "step":
         eng, st = engine.step(a.run)
         if st["complete"]:
@@ -55,7 +67,11 @@ def main(argv=None):
         cfg = json.load(open(os.path.join(a.run, "config.json")))
         w = engine.build(cfg)
         eng = engine.Engine(w, engine.RunSource(a.run, cfg["llm_roles"], strict=True), cfg["k_agents"])
-        eng.run(w.t + cfg["months"])
+        try:
+            eng.run(w.t + cfg["months"])
+        except RuntimeError as e:
+            print(f"replay failed: {e} Run produced at code version {cfg.get('code_version', 'unknown')}.")
+            sys.exit(1)
         h = engine.event_hash(w)
         ok = h == st0.get("event_hash")
         print(f"replay hash={h} recorded={st0.get('event_hash')} identical={ok}")
