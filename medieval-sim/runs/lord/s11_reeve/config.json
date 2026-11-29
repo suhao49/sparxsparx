@@ -8,5 +8,6 @@
  ],
  "scenario": "historical",
  "fixed_rent": null,
- "lord_info": "reeve"
+ "lord_info": "reeve",
+ "code_version": "e012dec"
 }

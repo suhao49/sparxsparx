@@ -8,5 +8,6 @@
  ],
  "scenario": "historical",
  "fixed_rent": null,
- "lord_info": "perfect"
+ "lord_info": "perfect",
+ "code_version": "e012dec"
 }
