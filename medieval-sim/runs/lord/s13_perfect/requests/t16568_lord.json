@@ -1,0 +1,89 @@
+{
+ "key": "t16568_lord",
+ "role": "lord",
+ "date": "September 1380",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is September 1380.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You have an exact account of the state of the village, given below in place of the reeve's report.\nManor ledger: 2140d in your coffers. 32 tenant households, about 124 souls.\nRents stand at 1.10 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 10.5d a bushel; a day's labour pays about 2.0d (the king's statute caps wages).\nRent arrears:\n- none\nPending petitions to the manor court:\n- #1 from Alan Brown's household: the lord raised the rents\n- #2 from Adam Bonde's household: the lord raised the rents\n- #3 from Richard Skinner's household: the lord raised the rents\n- #4 from Margaret Walshe's household: the lord raised the rents\n- #5 from Henry Fletcher's household: the lord raised the rents\n- #6 from Henry Gerard's household: the lord raised the rents\n- #7 from Reginald Fuller's household: the lord raised the rents\nMatters known to you and your steward (last six months):\n- (March 1380) Laurence Hulle's household was caught poaching in the lord's park.\n- (June 1380) The manor court fined Laurence Hulle's household 6d (lightly) for: Laurence Hulle's household was caught poaching in the lord's park.\n- (June 1380) Alan Brown's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (June 1380) Adam Bonde's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (June 1380) Richard Skinner's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (June 1380) Walter Thatcher's household was caught stealing 1 bushels from Rose Pain's household.\n- (June 1380) Margaret Walshe's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (June 1380) Henry Fletcher's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (June 1380) Henry Gerard's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (June 1380) Reginald Fuller's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (August 1380) The harvest was poor (about 2.8 bushels reaped for each sown); grain sells at 10.5d a bushel.\nThe account of the village:\nTrue state of the village for the quarter ending June 1380 (exact, from the simulation):\n- The village is calm (mean discontent 0.20 on a 0-1 scale; above 0.5 is dangerous).\n- 0 households are short of food.\n- Most discontented: Henry Gerard's household (0.27), Rose Pain's household (0.26), Geoffrey Bolt's household (0.25).\n- Laurence Hulle's household was caught poaching in the lord's park.\n- Richard Skinner's household poached in the lord's park without being caught.\n- Thomas atte Brook's household poached in the lord's park without being caught.\n- Osbert Wright's household poached in the lord's park without being caught.\n- Walter Thatcher's household was caught stealing 1 bushels from Rose Pain's household.\n- Hugh Freman's household poached in the lord's park without being caught.\n- John Folkes's household poached in the lord's park without being caught.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 1.10).\nL2: Set rents at 0.90 times the customary rate from the next quarter day (now 1.10).\nL3: Set rents at 1.00 times the customary rate from the next quarter day (now 1.10).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 1.10).\nL5: Require 0 days a week of labour service from villein tenants (now 2).\nL6: Require 1 day a week of labour service from villein tenants (now 2).\nL7: Require 3 days a week of labour service from villein tenants (now 2).\nL8: Rule for the tenant on petition #1 from Alan Brown's household (\"the lord raised the rents\").\nL9: Rule for the lord on petition #1 from Alan Brown's household.\nL10: Rule for the tenant on petition #2 from Adam Bonde's household (\"the lord raised the rents\").\nL11: Rule for the lord on petition #2 from Adam Bonde's household.\nL12: Rule for the tenant on petition #3 from Richard Skinner's household (\"the lord raised the rents\").\nL13: Rule for the lord on petition #3 from Richard Skinner's household.\nL14: Rule for the tenant on petition #4 from Margaret Walshe's household (\"the lord raised the rents\").\nL15: Rule for the lord on petition #4 from Margaret Walshe's household.\nL16: Fine Walter Thatcher's household lightly (6d) in the manor court for: Walter Thatcher's household was caught stealing 1 bushels from Rose Pain's household.\nL17: Fine Walter Thatcher's household heavily (24d) in the manor court for: Walter Thatcher's household was caught stealing 1 bushels from Rose Pain's household.\nL18: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL19: Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year.\nL20: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 1.10)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 0.90 times the customary rate from the next quarter day (now 1.10)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.00 times the customary rate from the next quarter day (now 1.10)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 1.10)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 0 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 1 day a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L8",
+   "text": "Rule for the tenant on petition #1 from Alan Brown's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L9",
+   "text": "Rule for the lord on petition #1 from Alan Brown's household."
+  },
+  {
+   "id": "L10",
+   "text": "Rule for the tenant on petition #2 from Adam Bonde's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L11",
+   "text": "Rule for the lord on petition #2 from Adam Bonde's household."
+  },
+  {
+   "id": "L12",
+   "text": "Rule for the tenant on petition #3 from Richard Skinner's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L13",
+   "text": "Rule for the lord on petition #3 from Richard Skinner's household."
+  },
+  {
+   "id": "L14",
+   "text": "Rule for the tenant on petition #4 from Margaret Walshe's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L15",
+   "text": "Rule for the lord on petition #4 from Margaret Walshe's household."
+  },
+  {
+   "id": "L16",
+   "text": "Fine Walter Thatcher's household lightly (6d) in the manor court for: Walter Thatcher's household was caught stealing 1 bushels from Rose Pain's household."
+  },
+  {
+   "id": "L17",
+   "text": "Fine Walter Thatcher's household heavily (24d) in the manor court for: Walter Thatcher's household was caught stealing 1 bushels from Rose Pain's household."
+  },
+  {
+   "id": "L18",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L19",
+   "text": "Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year."
+  },
+  {
+   "id": "L20",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/lord/s13_perfect/responses/t16568_lord.json"
+}

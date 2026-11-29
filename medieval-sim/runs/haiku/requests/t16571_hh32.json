@@ -1,0 +1,53 @@
+{
+ "key": "t16571_hh32",
+ "role": "peasant",
+ "date": "December 1380",
+ "prompt": "You are Ralph Hulle, aged 44, head of a free household holding a cottage and about 3 acres in the manor of Wynmere, England. It is December 1380.\nTemperament: timid, conventionally devout.\nYour household: Emma (38), Alan (10), Maud (5).\nStores: 0 bushels of grain (about 0.0 months of food for your household) and 213d in coin.\nDebts: 6 bushels owed to Reginald Fowler's household.\nHow you feel about your lot: uneasy.\nGrievances:\n- You resent the lord: the manor court rejected your petition.\n- You resent the lord: the lord raised the rents.\nWhat you know of recent events (oldest first):\n- (September 1380) The manor court fined Roger Crane's household 6d (lightly) for: Roger Crane's household was caught poaching in the lord's park.\n- (September 1380) Geoffrey Taylor's household lent 4 bushels of grain to Peter atte Wode's household.\n- (September 1380) Reginald Fowler's household lent 6 bushels of grain to Ralph Hulle's household.\n- (September 1380) Geoffrey Miller's household lent 5 bushels of grain to Peter atte Wode's household.\n- (September 1380) Elias Cooper's household lent 4 bushels of grain to John Brewster's household.\n- (November 1380) John Folkes died, aged 39.\n- (December 1380) The manor court found against Ralph Hulle's household on their petition (the lord raised the rents).\n- (December 1380) The manor court found against Philip Herring's household on their petition (the lord raised the rents).\n- (December 1380) The manor court fined Christina Baker's household 6d (lightly) for: Christina Baker's household refused labour service on the demesne.\n- (December 1380) The manor court fined Roger Crane's household 6d (lightly) for: Roger Crane's household was caught poaching in the lord's park.\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 8.2d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Ask Reginald Fowler's household to lend you grain.\nA3: Ask Felicia Folkes's household to lend you grain.\nA4: Ask Geoffrey Miller's household to lend you grain.\nA5: Petition the manor court for redress: the manor court rejected your petition.\nA6: Refuse to pay your rent at Lady Day (March 1381).\nA7: Poach game or take wood from the lord's park at night.\nA8: Steal grain from the store of Reginald Fowler's household.\nA9: Steal grain from the store of Felicia Folkes's household.\nA10: Abandon your holding and flee the manor with your household to seek work elsewhere.\nA11: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Ask Reginald Fowler's household to lend you grain."
+  },
+  {
+   "id": "A3",
+   "text": "Ask Felicia Folkes's household to lend you grain."
+  },
+  {
+   "id": "A4",
+   "text": "Ask Geoffrey Miller's household to lend you grain."
+  },
+  {
+   "id": "A5",
+   "text": "Petition the manor court for redress: the manor court rejected your petition."
+  },
+  {
+   "id": "A6",
+   "text": "Refuse to pay your rent at Lady Day (March 1381)."
+  },
+  {
+   "id": "A7",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A8",
+   "text": "Steal grain from the store of Reginald Fowler's household."
+  },
+  {
+   "id": "A9",
+   "text": "Steal grain from the store of Felicia Folkes's household."
+  },
+  {
+   "id": "A10",
+   "text": "Abandon your holding and flee the manor with your household to seek work elsewhere."
+  },
+  {
+   "id": "A11",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16571_hh32.json"
+}

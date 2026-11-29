@@ -1,0 +1,37 @@
+{
+ "key": "t16562_hh4",
+ "role": "peasant",
+ "date": "March 1380",
+ "prompt": "You are Roger Long, aged 56, head of a villein household holding a half-virgate (about 15 acres) in the manor of Wynmere, England. It is March 1380.\nTemperament: timid, worldly.\nYour household: Matilda (49), Juliana (5).\nStores: 16 bushels of grain (about 6.0 months of food for your household) and 69d in coin.\nDebts: none.\nHow you feel about your lot: content enough.\nGrievances:\n- None in particular.\nWhat you know of recent events (oldest first):\n- Nothing of note.\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 7.0d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Refuse your 2 days a week of labour on the lord's demesne this season.\nA3: Refuse to pay your rent at Midsummer (June 1380).\nA4: Poach game or take wood from the lord's park at night.\nA5: Steal grain from the store of Geoffrey Skinner's household.\nA6: Steal grain from the store of Alan Fletcher's household.\nA7: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Refuse your 2 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A3",
+   "text": "Refuse to pay your rent at Midsummer (June 1380)."
+  },
+  {
+   "id": "A4",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A5",
+   "text": "Steal grain from the store of Geoffrey Skinner's household."
+  },
+  {
+   "id": "A6",
+   "text": "Steal grain from the store of Alan Fletcher's household."
+  },
+  {
+   "id": "A7",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16562_hh4.json"
+}

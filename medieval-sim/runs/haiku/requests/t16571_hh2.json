@@ -1,0 +1,45 @@
+{
+ "key": "t16571_hh2",
+ "role": "peasant",
+ "date": "December 1380",
+ "prompt": "You are Walter Hayward, aged 49, head of a free household holding a cottage with no land in the manor of Wynmere, England. It is December 1380.\nTemperament: reckless, conventionally devout.\nYour household: Margaret (49), Stephen (16), Margery (13).\nStores: 0 bushels of grain (about 0.0 months of food for your household) and 513d in coin.\nDebts: 5 bushels owed to Walter Bolt's household.\nHow you feel about your lot: uneasy.\nGrievances:\n- None in particular.\nWhat you know of recent events (oldest first):\n- (September 1380) Thomas Coke's household lent 3 bushels of grain to Christina Baker's household.\n- (September 1380) Adam Gardiner's household lent 4 bushels of grain to Nicholas Walshe's household.\n- (September 1380) Walter Bolt's household refused to lend grain to Walter Hayward's household.\n- (September 1380) Christina Baker's household refused labour service on the demesne.\n- (September 1380) Elias Cooper's household lent 4 bushels of grain to Roger atte Brook's household.\n- (September 1380) Roger Crane's household was caught poaching in the lord's park.\n- (December 1380) The manor court found against Ralph Hulle's household on their petition (the lord raised the rents).\n- (December 1380) The manor court found against Philip Herring's household on their petition (the lord raised the rents).\n- (December 1380) The manor court fined Christina Baker's household 6d (lightly) for: Christina Baker's household refused labour service on the demesne.\n- (December 1380) The manor court fined Roger Crane's household 6d (lightly) for: Roger Crane's household was caught poaching in the lord's park.\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 8.2d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Ask Walter Bolt's household to lend you grain.\nA3: Ask Roger Long's household to lend you grain.\nA4: Refuse to pay your rent at Lady Day (March 1381).\nA5: Poach game or take wood from the lord's park at night.\nA6: Steal grain from the store of Walter Bolt's household.\nA7: Steal grain from the store of Roger Long's household.\nA8: Abandon your holding and flee the manor with your household to seek work elsewhere.\nA9: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Ask Walter Bolt's household to lend you grain."
+  },
+  {
+   "id": "A3",
+   "text": "Ask Roger Long's household to lend you grain."
+  },
+  {
+   "id": "A4",
+   "text": "Refuse to pay your rent at Lady Day (March 1381)."
+  },
+  {
+   "id": "A5",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A6",
+   "text": "Steal grain from the store of Walter Bolt's household."
+  },
+  {
+   "id": "A7",
+   "text": "Steal grain from the store of Roger Long's household."
+  },
+  {
+   "id": "A8",
+   "text": "Abandon your holding and flee the manor with your household to seek work elsewhere."
+  },
+  {
+   "id": "A9",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16571_hh2.json"
+}

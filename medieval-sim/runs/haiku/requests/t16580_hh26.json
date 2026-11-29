@@ -1,0 +1,53 @@
+{
+ "key": "t16580_hh26",
+ "role": "peasant",
+ "date": "September 1381",
+ "prompt": "You are Reginald Fowler, aged 46, head of a villein household holding a half-virgate (about 15 acres) in the manor of Wynmere, England. It is September 1381.\nTemperament: bold, conventionally devout.\nYour household: Petronilla (45), Osbert (19), Geoffrey (3), Hugh (3).\nStores: 24 bushels of grain (about 6.4 months of food for your household) and 154d in coin.\nDebts: none.\nHow you feel about your lot: uneasy.\nGrievances:\n- You resent the king: the king's poll tax took coin you could not spare.\n- You resent the lord: the manor court fined you  (Reginald Fowler's household was caught poaching in the lord's park.).\nWhat you know of recent events (oldest first):\n- (July 1381) The manor court fined Walter Hayward's household 24d (heavily) for: An attempt to rouse the village (led by no clear leader) gathered only 6 households and came to nothing.\n- (July 1381) Maud Smith's household refused to lend grain to Simon Cook's household.\n- (July 1381) Maud Smith's household refused to lend grain to Geoffrey Taylor's household.\n- (July 1381) Reginald Fowler's household was caught poaching in the lord's park.\n- (August 1381) The harvest was poor (about 3.2 bushels reaped for each sown); grain sells at 9.0d a bushel.\n- (August 1381) Sir Ralph Daunsey lowered rents to 0.90 of the customary rate and remitted a day of service (1 days a week now).\n- (August 1381) Reginald Fowler's household lent 6 bushels of grain to Ralph Hulle's household.\n- (August 1381) Reginald Fowler's household lent 2 bushels of grain to Ralph Hulle's household.\n- (September 1381) The manor court fined Reginald Fowler's household 6d (lightly) for: Reginald Fowler's household was caught poaching in the lord's park.\n- (September 1381) The manor court fined Walter Bolt's household 6d (lightly) for: An attempt to rouse the village (led by no clear leader) gathered only 1 households and came to nothing.\nThe lord's terms: Rents stand at 0.90 times the customary rate; villeins owe 1 days a week of labour service on the demesne. Grain sells at 9.0d a bushel; a day's labour pays about 2.0d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Lend grain to Peter atte Wode's household, who are short.\nA3: Give grain freely to Peter atte Wode's household, who are short.\nA4: Petition the manor court for redress: the manor court fined you  (Reginald Fowler's household was caught poaching in the lord's park.).\nA5: Refuse your 1 days a week of labour on the lord's demesne this season.\nA6: Refuse to pay your rent at Christmas (December 1381).\nA7: Poach game or take wood from the lord's park at night.\nA8: Steal grain from the store of Ralph Hulle's household.\nA9: Steal grain from the store of John Thatcher's household.\nA10: Pledge to join a rising if your neighbours rise.\nA11: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Lend grain to Peter atte Wode's household, who are short."
+  },
+  {
+   "id": "A3",
+   "text": "Give grain freely to Peter atte Wode's household, who are short."
+  },
+  {
+   "id": "A4",
+   "text": "Petition the manor court for redress: the manor court fined you  (Reginald Fowler's household was caught poaching in the lord's park.)."
+  },
+  {
+   "id": "A5",
+   "text": "Refuse your 1 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A6",
+   "text": "Refuse to pay your rent at Christmas (December 1381)."
+  },
+  {
+   "id": "A7",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A8",
+   "text": "Steal grain from the store of Ralph Hulle's household."
+  },
+  {
+   "id": "A9",
+   "text": "Steal grain from the store of John Thatcher's household."
+  },
+  {
+   "id": "A10",
+   "text": "Pledge to join a rising if your neighbours rise."
+  },
+  {
+   "id": "A11",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16580_hh26.json"
+}

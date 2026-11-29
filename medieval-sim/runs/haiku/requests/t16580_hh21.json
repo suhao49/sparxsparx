@@ -1,0 +1,41 @@
+{
+ "key": "t16580_hh21",
+ "role": "peasant",
+ "date": "September 1381",
+ "prompt": "You are Simon Cook, aged 39, head of a villein household holding a full virgate (about 30 acres) in the manor of Wynmere, England. It is September 1381.\nTemperament: bold, deeply pious.\nYour household: Rose (39), Walter (17), Gilbert (13), Reginald (11).\nStores: 40 bushels of grain (about 9.2 months of food for your household) and 96d in coin.\nDebts: none.\nHow you feel about your lot: content enough.\nGrievances:\n- You resent the king: the king's poll tax took coin you could not spare.\nWhat you know of recent events (oldest first):\n- (July 1381) Maud Smith's household refused to lend grain to Peter atte Wode's household.\n- (July 1381) Cecily Godwin's household petitioned the manor court: the lord raised the rents.\n- (July 1381) Maud Smith's household refused to lend grain to Margaret Hobbe's household.\n- (August 1381) The harvest was poor (about 3.2 bushels reaped for each sown); grain sells at 9.0d a bushel.\n- (August 1381) Sir Ralph Daunsey lowered rents to 0.90 of the customary rate and remitted a day of service (1 days a week now).\n- (August 1381) Roger Long's household lent 4 bushels of grain to Roger Crane's household.\n- (August 1381) Simon Cook's household lent 6 bushels of grain to Roger Crane's household.\n- (August 1381) Simon Cook's household lent 6 bushels of grain to Roger Crane's household.\n- (September 1381) The manor court fined Reginald Fowler's household 6d (lightly) for: Reginald Fowler's household was caught poaching in the lord's park.\n- (September 1381) The manor court fined Walter Bolt's household 6d (lightly) for: An attempt to rouse the village (led by no clear leader) gathered only 1 households and came to nothing.\nThe lord's terms: Rents stand at 0.90 times the customary rate; villeins owe 1 days a week of labour service on the demesne. Grain sells at 9.0d a bushel; a day's labour pays about 2.0d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Refuse your 1 days a week of labour on the lord's demesne this season.\nA3: Refuse to pay your rent at Christmas (December 1381).\nA4: Poach game or take wood from the lord's park at night.\nA5: Steal grain from the store of Roger Crane's household.\nA6: Steal grain from the store of John Pecche's household.\nA7: Pledge to join a rising if your neighbours rise.\nA8: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Refuse your 1 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A3",
+   "text": "Refuse to pay your rent at Christmas (December 1381)."
+  },
+  {
+   "id": "A4",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A5",
+   "text": "Steal grain from the store of Roger Crane's household."
+  },
+  {
+   "id": "A6",
+   "text": "Steal grain from the store of John Pecche's household."
+  },
+  {
+   "id": "A7",
+   "text": "Pledge to join a rising if your neighbours rise."
+  },
+  {
+   "id": "A8",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16580_hh21.json"
+}

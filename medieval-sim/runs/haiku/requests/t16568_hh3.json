@@ -1,0 +1,53 @@
+{
+ "key": "t16568_hh3",
+ "role": "peasant",
+ "date": "September 1380",
+ "prompt": "You are Roger Crane, aged 40, head of a villein household holding a cottage and about 3 acres in the manor of Wynmere, England. It is September 1380.\nTemperament: reckless, deeply pious.\nYour household: Felicia (31), Roger (4).\nStores: 7 bushels of grain (about 2.9 months of food for your household) and 236d in coin.\nDebts: 6 bushels owed to Simon Cook's household.\nHow you feel about your lot: uneasy.\nGrievances:\n- You resent the lord: the lord raised the rents.\n- You resent the lord: the manor court fined you  (Roger Crane's household was caught poaching in the lord's park.).\nWhat you know of recent events (oldest first):\n- (March 1380) Reginald Fowler's household refused to lend grain to Ralph Hulle's household.\n- (June 1380) Sir Ralph Daunsey set rents at 1.10 times the customary rate.\n- (June 1380) Nicholas Walshe's household poached in the lord's park without being caught.\n- (June 1380) Alan Fletcher's household petitioned the manor court: the lord raised the rents.\n- (June 1380) Maud Smith's household refused to lend grain to Geoffrey Taylor's household.\n- (June 1380) Roger Crane's household was caught poaching in the lord's park.\n- (August 1380) The harvest was middling (about 3.5 bushels reaped for each sown); grain sells at 8.2d a bushel.\n- (August 1380) Alan Baker died, aged 44.\n- (September 1380) Sir Ralph Daunsey set rents at 1.00 times the customary rate.\n- (September 1380) The manor court fined Roger Crane's household 6d (lightly) for: Roger Crane's household was caught poaching in the lord's park.\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 8.2d a bushel; a day's labour pays about 2.0d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Ask Simon Cook's household to lend you grain.\nA3: Ask Roger Long's household to lend you grain.\nA4: Ask Walter Bolt's household to lend you grain.\nA5: Petition the manor court for redress: the lord raised the rents.\nA6: Refuse your 2 days a week of labour on the lord's demesne this season.\nA7: Refuse to pay your rent at Christmas (December 1380).\nA8: Poach game or take wood from the lord's park at night.\nA9: Steal grain from the store of Simon Cook's household.\nA10: Steal grain from the store of Roger Long's household.\nA11: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Ask Simon Cook's household to lend you grain."
+  },
+  {
+   "id": "A3",
+   "text": "Ask Roger Long's household to lend you grain."
+  },
+  {
+   "id": "A4",
+   "text": "Ask Walter Bolt's household to lend you grain."
+  },
+  {
+   "id": "A5",
+   "text": "Petition the manor court for redress: the lord raised the rents."
+  },
+  {
+   "id": "A6",
+   "text": "Refuse your 2 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A7",
+   "text": "Refuse to pay your rent at Christmas (December 1380)."
+  },
+  {
+   "id": "A8",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A9",
+   "text": "Steal grain from the store of Simon Cook's household."
+  },
+  {
+   "id": "A10",
+   "text": "Steal grain from the store of Roger Long's household."
+  },
+  {
+   "id": "A11",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16568_hh3.json"
+}

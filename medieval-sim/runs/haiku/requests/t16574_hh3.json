@@ -1,0 +1,53 @@
+{
+ "key": "t16574_hh3",
+ "role": "peasant",
+ "date": "March 1381",
+ "prompt": "You are Roger Crane, aged 40, head of a villein household holding a cottage and about 3 acres in the manor of Wynmere, England. It is March 1381.\nTemperament: reckless, deeply pious.\nYour household: Felicia (32), Roger (4), Margery (0).\nStores: 1 bushels of grain (about 0.3 months of food for your household) and 350d in coin.\nDebts: 12 bushels owed to Simon Cook's household.\nHow you feel about your lot: resentful.\nGrievances:\n- You resent the king: the king's poll tax took coin you could not spare.\n- You resent the lord: the lord raised the rents.\n- You resent the lord: the manor court fined you  (Roger Crane's household was caught poaching in the lord's park.).\n- You resent the lord: the manor court fined you  (Roger Crane's household was caught poaching in the lord's park.).\nWhat you know of recent events (oldest first):\n- (December 1380) The manor court fined Roger Crane's household 6d (lightly) for: Roger Crane's household was caught poaching in the lord's park.\n- (December 1380) Simon Cook's household lent 6 bushels of grain to Roger Crane's household.\n- (December 1380) Roger Long's household lent 2 bushels of grain to Margaret Hobbe's household.\n- (December 1380) Geoffrey Miller's household refused to lend grain to Peter atte Wode's household.\n- (December 1380) Walter Bolt's household lent 5 bushels of grain to Walter Hayward's household.\n- (December 1380) Thomas Coke's household lent 1 bushels of grain to Christina Baker's household.\n- (January 1381) Roger Crane's household paid 24d to the king's poll tax.\n- (January 1381) John Walshe died, aged 3.\n- (March 1381) The manor court found against Hugh Colyn's household on their petition (the lord raised the rents).\n- (March 1381) The manor court found against Alan Fletcher's household on their petition (the lord raised the rents).\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 8.2d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Ask Simon Cook's household to lend you grain.\nA3: Ask Roger Long's household to lend you grain.\nA4: Petition the manor court for redress: the lord raised the rents.\nA5: Refuse your 2 days a week of labour on the lord's demesne this season.\nA6: Refuse to pay your rent at Midsummer (June 1381).\nA7: Poach game or take wood from the lord's park at night.\nA8: Steal grain from the store of Simon Cook's household.\nA9: Steal grain from the store of Roger Long's household.\nA10: Abandon your holding and flee the manor with your household to seek work elsewhere.\nA11: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Ask Simon Cook's household to lend you grain."
+  },
+  {
+   "id": "A3",
+   "text": "Ask Roger Long's household to lend you grain."
+  },
+  {
+   "id": "A4",
+   "text": "Petition the manor court for redress: the lord raised the rents."
+  },
+  {
+   "id": "A5",
+   "text": "Refuse your 2 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A6",
+   "text": "Refuse to pay your rent at Midsummer (June 1381)."
+  },
+  {
+   "id": "A7",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A8",
+   "text": "Steal grain from the store of Simon Cook's household."
+  },
+  {
+   "id": "A9",
+   "text": "Steal grain from the store of Roger Long's household."
+  },
+  {
+   "id": "A10",
+   "text": "Abandon your holding and flee the manor with your household to seek work elsewhere."
+  },
+  {
+   "id": "A11",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16574_hh3.json"
+}

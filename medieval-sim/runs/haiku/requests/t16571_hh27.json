@@ -1,0 +1,49 @@
+{
+ "key": "t16571_hh27",
+ "role": "peasant",
+ "date": "December 1380",
+ "prompt": "You are Philip Herring, aged 41, head of a villein household holding a half-virgate (about 15 acres) in the manor of Wynmere, England. It is December 1380.\nTemperament: timid, conventionally devout.\nYour household: Christina (32), Juliana (11), Nicholas (0).\nStores: 21 bushels of grain (about 6.6 months of food for your household) and 83d in coin.\nDebts: none.\nHow you feel about your lot: uneasy.\nGrievances:\n- You resent the lord: the manor court rejected your petition.\n- You resent the lord: the lord raised the rents.\nWhat you know of recent events (oldest first):\n- (August 1380) The harvest was middling (about 3.5 bushels reaped for each sown); grain sells at 8.2d a bushel.\n- (September 1380) Sir Ralph Daunsey set rents at 1.00 times the customary rate.\n- (September 1380) The manor court fined Roger Crane's household 6d (lightly) for: Roger Crane's household was caught poaching in the lord's park.\n- (September 1380) Geoffrey Miller's household lent 5 bushels of grain to Peter atte Wode's household.\n- (September 1380) John Godwin's household refused to lend grain to Felicia Wright's household.\n- (September 1380) Laurence Webbe's household lent 3 bushels of grain to Felicia Wright's household.\n- (December 1380) The manor court found against Ralph Hulle's household on their petition (the lord raised the rents).\n- (December 1380) The manor court found against Philip Herring's household on their petition (the lord raised the rents).\n- (December 1380) The manor court fined Christina Baker's household 6d (lightly) for: Christina Baker's household refused labour service on the demesne.\n- (December 1380) The manor court fined Roger Crane's household 6d (lightly) for: Roger Crane's household was caught poaching in the lord's park.\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 8.2d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Lend grain to Felicia Wright's household, who are short.\nA3: Give grain freely to Felicia Wright's household, who are short.\nA4: Petition the manor court for redress: the manor court rejected your petition.\nA5: Refuse your 2 days a week of labour on the lord's demesne this season.\nA6: Refuse to pay your rent at Lady Day (March 1381).\nA7: Poach game or take wood from the lord's park at night.\nA8: Steal grain from the store of Simon Cook's household.\nA9: Steal grain from the store of Reginald Fowler's household.\nA10: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Lend grain to Felicia Wright's household, who are short."
+  },
+  {
+   "id": "A3",
+   "text": "Give grain freely to Felicia Wright's household, who are short."
+  },
+  {
+   "id": "A4",
+   "text": "Petition the manor court for redress: the manor court rejected your petition."
+  },
+  {
+   "id": "A5",
+   "text": "Refuse your 2 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A6",
+   "text": "Refuse to pay your rent at Lady Day (March 1381)."
+  },
+  {
+   "id": "A7",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A8",
+   "text": "Steal grain from the store of Simon Cook's household."
+  },
+  {
+   "id": "A9",
+   "text": "Steal grain from the store of Reginald Fowler's household."
+  },
+  {
+   "id": "A10",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16571_hh27.json"
+}

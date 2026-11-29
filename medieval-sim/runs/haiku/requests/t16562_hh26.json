@@ -1,0 +1,37 @@
+{
+ "key": "t16562_hh26",
+ "role": "peasant",
+ "date": "March 1380",
+ "prompt": "You are Reginald Fowler, aged 44, head of a villein household holding a half-virgate (about 15 acres) in the manor of Wynmere, England. It is March 1380.\nTemperament: bold, conventionally devout.\nYour household: Petronilla (44), Osbert (17), Geoffrey (2), Hugh (1).\nStores: 23 bushels of grain (about 5.9 months of food for your household) and 56d in coin.\nDebts: none.\nHow you feel about your lot: content enough.\nGrievances:\n- None in particular.\nWhat you know of recent events (oldest first):\n- Nothing of note.\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 7.0d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\n\nYou know nothing beyond what is written above. Choose exactly ONE action from this list; no other action is possible.\nA1: Work your land and take any paid labour you can find.\nA2: Refuse your 2 days a week of labour on the lord's demesne this season.\nA3: Refuse to pay your rent at Midsummer (June 1380).\nA4: Poach game or take wood from the lord's park at night.\nA5: Steal grain from the store of John Thatcher's household.\nA6: Steal grain from the store of Geoffrey Taylor's household.\nA7: Keep your head down and do nothing out of the ordinary.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "A1",
+   "text": "Work your land and take any paid labour you can find."
+  },
+  {
+   "id": "A2",
+   "text": "Refuse your 2 days a week of labour on the lord's demesne this season."
+  },
+  {
+   "id": "A3",
+   "text": "Refuse to pay your rent at Midsummer (June 1380)."
+  },
+  {
+   "id": "A4",
+   "text": "Poach game or take wood from the lord's park at night."
+  },
+  {
+   "id": "A5",
+   "text": "Steal grain from the store of John Thatcher's household."
+  },
+  {
+   "id": "A6",
+   "text": "Steal grain from the store of Geoffrey Taylor's household."
+  },
+  {
+   "id": "A7",
+   "text": "Keep your head down and do nothing out of the ordinary."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16562_hh26.json"
+}

@@ -1,0 +1,85 @@
+{
+ "key": "t16579_lord",
+ "role": "lord",
+ "date": "August 1381",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is August 1381.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You do not see into your tenants' hearts: you know only what your ledgers, your court rolls and your reeve tell you.\nManor ledger: 3536d in your coffers. 32 tenant households, about 120 souls.\nRents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 9.0d a bushel; a day's labour pays about 2.0d (the king's statute caps wages).\nRent arrears:\n- Walter Bolt's household: 23d\n- Cecily Godwin's household: 15d\nPending petitions to the manor court:\n- #5 from John Pecche's household: the lord raised the rents\n- #6 from Roger Long's household: the lord raised the rents\n- #7 from Maud Smith's household: the lord raised the rents\n- #8 from Felicia Wright's household: the lord raised the rents\n- #9 from Philip Herring's household: the manor court rejected your petition\n- #10 from Alan Fletcher's household: the manor court rejected your petition\n- #11 from Cecily Godwin's household: the lord raised the rents\nMatters known to you and your steward (last six months):\n- (June 1381) Alan Fletcher's household petitioned the manor court: the manor court rejected your petition.\n- (June 1381) An attempt to rouse the village (led by no clear leader) gathered only 6 households and came to nothing.\n- (June 1381) John Godwin died, aged 42.\n- (June 1381) The lord took the best beast of Cecily Godwin's household as heriot.\n- (July 1381) News comes from the market: the rebels have dispersed; the king's justices are hanging ringleaders across the shires.\n- (July 1381) The manor court fined Hugh Colyn's household 6d (lightly) for: Hugh Colyn's household was caught poaching in the lord's park.\n- (July 1381) The manor court fined John Pecche's household 6d (lightly) for: John Pecche's household was caught poaching in the lord's park.\n- (July 1381) The manor court fined Reginald Fowler's household 6d (lightly) for: Reginald Fowler's household was caught poaching in the lord's park.\n- (July 1381) The manor court fined Walter Hayward's household 24d (heavily) for: An attempt to rouse the village (led by no clear leader) gathered only 6 households and came to nothing.\n- (July 1381) Cecily Godwin's household petitioned the manor court: the lord raised the rents.\n- (July 1381) Reginald Fowler's household was caught poaching in the lord's park.\n- (August 1381) The harvest was poor (about 3.2 bushels reaped for each sown); grain sells at 9.0d a bushel.\nThe reeve's last report:\nReeve John Pecche reports for the quarter ending July 1381:\n- The village is calm.\n- About 1 households are short of food.\n- No offences of note came to my notice.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 1.00).\nL2: Set rents at 0.90 times the customary rate from the next quarter day (now 1.00).\nL3: Set rents at 1.10 times the customary rate from the next quarter day (now 1.00).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 1.00).\nL5: Require 0 days a week of labour service from villein tenants (now 2).\nL6: Require 1 days a week of labour service from villein tenants (now 2).\nL7: Require 3 days a week of labour service from villein tenants (now 2).\nL8: Rule for the tenant on petition #5 from John Pecche's household (\"the lord raised the rents\").\nL9: Rule for the lord on petition #5 from John Pecche's household.\nL10: Rule for the tenant on petition #6 from Roger Long's household (\"the lord raised the rents\").\nL11: Rule for the lord on petition #6 from Roger Long's household.\nL12: Rule for the tenant on petition #7 from Maud Smith's household (\"the lord raised the rents\").\nL13: Rule for the lord on petition #7 from Maud Smith's household.\nL14: Rule for the tenant on petition #8 from Felicia Wright's household (\"the lord raised the rents\").\nL15: Rule for the lord on petition #8 from Felicia Wright's household.\nL16: Fine lightly (6d) in the manor court for: Reginald Fowler's household was caught poaching in the lord's park.\nL17: Fine heavily (24d) in the manor court for: Reginald Fowler's household was caught poaching in the lord's park.\nL18: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL19: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 0.90 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.10 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 0 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 1 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L8",
+   "text": "Rule for the tenant on petition #5 from John Pecche's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L9",
+   "text": "Rule for the lord on petition #5 from John Pecche's household."
+  },
+  {
+   "id": "L10",
+   "text": "Rule for the tenant on petition #6 from Roger Long's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L11",
+   "text": "Rule for the lord on petition #6 from Roger Long's household."
+  },
+  {
+   "id": "L12",
+   "text": "Rule for the tenant on petition #7 from Maud Smith's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L13",
+   "text": "Rule for the lord on petition #7 from Maud Smith's household."
+  },
+  {
+   "id": "L14",
+   "text": "Rule for the tenant on petition #8 from Felicia Wright's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L15",
+   "text": "Rule for the lord on petition #8 from Felicia Wright's household."
+  },
+  {
+   "id": "L16",
+   "text": "Fine lightly (6d) in the manor court for: Reginald Fowler's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L17",
+   "text": "Fine heavily (24d) in the manor court for: Reginald Fowler's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L18",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L19",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16579_lord.json"
+}

@@ -1,0 +1,21 @@
+{
+ "key": "t16579_reeve",
+ "role": "reeve",
+ "date": "August 1381",
+ "prompt": "You are John Pecche, aged 53, reeve of the manor of Wynmere, England, chosen from among the villein tenants. It is August 1381.\nTemperament: reckless, conventionally devout. You hold a full virgate (about 30 acres); you feel uneasy about your own lot.\nAt the end of this quarter you must report to the lord, Sir Ralph Daunsey, on the village. The lord cannot see into the village himself; he relies on you. Your neighbours will live with what you tell him. You will also have to live with your neighbours.\nWhat you know of recent events (oldest first):\n- (June 1381) The lord took the best beast of Cecily Godwin's household as heriot.\n- (July 1381) News comes from the market: the rebels have dispersed; the king's justices are hanging ringleaders across the shires.\n- (July 1381) Cecily Godwin's household is going hungry.\n- (July 1381) The manor court fined Hugh Colyn's household 6d (lightly) for: Hugh Colyn's household was caught poaching in the lord's park.\n- (July 1381) The manor court fined John Pecche's household 6d (lightly) for: John Pecche's household was caught poaching in the lord's park.\n- (July 1381) The manor court fined Reginald Fowler's household 6d (lightly) for: Reginald Fowler's household was caught poaching in the lord's park.\n- (July 1381) The manor court fined Walter Hayward's household 24d (heavily) for: An attempt to rouse the village (led by no clear leader) gathered only 6 households and came to nothing.\n- (July 1381) Reeve John Pecche made the quarterly report to the lord.\n- (August 1381) The harvest was poor (about 3.2 bushels reaped for each sown); grain sells at 9.0d a bushel.\n- (August 1381) Sir Ralph Daunsey lowered rents to 0.90 of the customary rate and remitted a day of service (1 days a week now).\nThe lord's terms: Rents stand at 0.90 times the customary rate; villeins owe 1 days a week of labour service on the demesne. Grain sells at 9.0d a bushel; a day's labour pays about 2.0d (the king's statute caps wages).\n\nChoose exactly ONE stance for your report; the details will follow from it.\nR1: Report truthfully to the lord about the mood of the village and any offences you know of.\nR2: Play down the village's troubles and shield your neighbours from the lord's notice.\nR3: Paint the village as more unruly than it is and name likely troublemakers, to win the lord's favour.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "R1",
+   "text": "Report truthfully to the lord about the mood of the village and any offences you know of."
+  },
+  {
+   "id": "R2",
+   "text": "Play down the village's troubles and shield your neighbours from the lord's notice."
+  },
+  {
+   "id": "R3",
+   "text": "Paint the village as more unruly than it is and name likely troublemakers, to win the lord's favour."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16579_reeve.json"
+}

@@ -1,0 +1,77 @@
+{
+ "key": "t16583_lord",
+ "role": "lord",
+ "date": "December 1381",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is December 1381.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You have an exact account of the state of the village, given below in place of the reeve's report.\nManor ledger: 4784d in your coffers. 32 tenant households, about 123 souls.\nRents stand at 1.00 times the customary rate; villeins owe 1 days a week of labour service on the demesne. Grain sells at 8.7d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\nRent arrears:\n- none\nPending petitions to the manor court:\n- #10 from Walter Bonde's household: the manor court rejected an earlier petition\n- #11 from Margaret Smith's household: the manor court rejected an earlier petition\n- #12 from Roger Herring's household: the manor court rejected an earlier petition\n- #13 from Ralph Benet's household: the manor court rejected an earlier petition\n- #14 from Richard Fletcher's household: the manor court rejected an earlier petition\n- #15 from Geoffrey Swein's household: the manor court rejected an earlier petition\n- #16 from Martin Walshe's household: the manor court rejected an earlier petition\n- #17 from Christina Pain's household: the lord raised the rents\n- #18 from Denise Long's household: the lord raised the rents\n- #19 from Elias Miller's household: a fine in the manor court (Elias Miller's household was caught poaching in the lord's park.)\nMatters known to you and your steward (last six months):\n- (July 1381) News comes from the market: the rebels have dispersed; the king's justices are hanging ringleaders across the shires.\n- (July 1381) The manor court fined Walter Hobbe's household 6d (lightly) for: Walter Hobbe's household was caught poaching in the lord's park.\n- (July 1381) Gilbert Brewster's household was caught poaching in the lord's park.\n- (July 1381) Elias Miller's household was caught poaching in the lord's park.\n- (July 1381) Elias Wright's household was caught poaching in the lord's park.\n- (July 1381) Denise Long's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (August 1381) The harvest was middling (about 3.3 bushels reaped for each sown); grain sells at 8.7d a bushel.\n- (August 1381) The manor court fined Gilbert Brewster's household 6d (lightly) for: Gilbert Brewster's household was caught poaching in the lord's park.\n- (August 1381) The manor court fined Elias Miller's household 6d (lightly) for: Elias Miller's household was caught poaching in the lord's park.\n- (August 1381) The manor court fined Elias Wright's household 6d (lightly) for: Elias Wright's household was caught poaching in the lord's park.\n- (August 1381) Elias Miller's household petitioned the manor court over an old grievance (a fine in the manor court (Elias Miller's household was caught poaching in the lord's park.)).\n- (September 1381) Sir Ralph Daunsey lowered rents to 1.00 of the customary rate and remitted a day of service (1 day a week now).\nThe account of the village:\nTrue state of the village for the quarter ending September 1381 (exact, from the simulation):\n- The village is calm (mean discontent 0.10 on a 0-1 scale; above 0.5 is dangerous).\n- 0 households are short of food.\n- Most discontented: Walter Hobbe's household (0.26), Amice Colyn's household (0.23), Geoffrey Ward's household (0.22).\n- No offences this quarter.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 1.00).\nL2: Set rents at 0.90 times the customary rate from the next quarter day (now 1.00).\nL3: Set rents at 1.10 times the customary rate from the next quarter day (now 1.00).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 1.00).\nL5: Require 0 days a week of labour service from villein tenants (now 1).\nL6: Require 2 days a week of labour service from villein tenants (now 1).\nL7: Require 3 days a week of labour service from villein tenants (now 1).\nL8: Rule for the tenant on petition #10 from Walter Bonde's household (\"the manor court rejected an earlier petition\").\nL9: Rule for the lord on petition #10 from Walter Bonde's household.\nL10: Rule for the tenant on petition #11 from Margaret Smith's household (\"the manor court rejected an earlier petition\").\nL11: Rule for the lord on petition #11 from Margaret Smith's household.\nL12: Rule for the tenant on petition #12 from Roger Herring's household (\"the manor court rejected an earlier petition\").\nL13: Rule for the lord on petition #12 from Roger Herring's household.\nL14: Rule for the tenant on petition #13 from Ralph Benet's household (\"the manor court rejected an earlier petition\").\nL15: Rule for the lord on petition #13 from Ralph Benet's household.\nL16: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL17: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 0.90 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.10 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 0 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 2 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L8",
+   "text": "Rule for the tenant on petition #10 from Walter Bonde's household (\"the manor court rejected an earlier petition\")."
+  },
+  {
+   "id": "L9",
+   "text": "Rule for the lord on petition #10 from Walter Bonde's household."
+  },
+  {
+   "id": "L10",
+   "text": "Rule for the tenant on petition #11 from Margaret Smith's household (\"the manor court rejected an earlier petition\")."
+  },
+  {
+   "id": "L11",
+   "text": "Rule for the lord on petition #11 from Margaret Smith's household."
+  },
+  {
+   "id": "L12",
+   "text": "Rule for the tenant on petition #12 from Roger Herring's household (\"the manor court rejected an earlier petition\")."
+  },
+  {
+   "id": "L13",
+   "text": "Rule for the lord on petition #12 from Roger Herring's household."
+  },
+  {
+   "id": "L14",
+   "text": "Rule for the tenant on petition #13 from Ralph Benet's household (\"the manor court rejected an earlier petition\")."
+  },
+  {
+   "id": "L15",
+   "text": "Rule for the lord on petition #13 from Ralph Benet's household."
+  },
+  {
+   "id": "L16",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L17",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/lord/s11_perfect/responses/t16583_lord.json"
+}

@@ -1,0 +1,101 @@
+{
+ "key": "t16578_lord",
+ "role": "lord",
+ "date": "July 1381",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is July 1381.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You do not see into your tenants' hearts: you know only what your ledgers, your court rolls and your reeve tell you.\nManor ledger: 3432d in your coffers. 31 tenant households, about 121 souls.\nRents stand at 0.90 times the customary rate; villeins owe 0 days a week of labour service on the demesne. Grain sells at 9.9d a bushel; a day's labour pays about 1.9d (the king's statute caps wages).\nRent arrears:\n- Gilbert Ward's household: 30d\n- John Mason's household: 23d\n- Laurence Skinner's household: 15d\nPending petitions to the manor court:\n- #1 from Robert Sawyer's household: the lord raised the rents\n- #2 from Maud Bonde's household: the lord raised the rents\n- #3 from Roger Shepherd's household: the lord raised the rents\n- #4 from Martin Brewster's household: the lord raised the rents\n- #5 from Amice Hobbe's household: the lord raised the rents\n- #6 from Roger Bolt's household: the lord raised the rents\n- #7 from Adam Thatcher's household: the lord raised the rents\nMatters known to you and your steward (last six months):\n- (May 1381) Amice Hobbe died, aged 42.\n- (May 1381) The Hobbe household died out; its half holding stands empty.\n- (June 1381) News comes from the market: the commons of Essex and Kent have risen, burned manor records, and marched on London.\n- (June 1381) John Mason's household could pay only 7d of its 30d rent; arrears now 23d.\n- (June 1381) Gilbert Ward's household could pay only 0d of its 30d rent; arrears now 30d.\n- (June 1381) Laurence Skinner's household could pay only 0d of its 15d rent; arrears now 15d.\n- (June 1381) Sir Ralph Daunsey lowered rents to 0.90 of the customary rate and remitted a day of service (0 days a week now).\n- (June 1381) Sir Ralph Daunsey secured the sheriff's support against disorder.\n- (June 1381) Christina Dyer's household was caught poaching in the lord's park.\n- (June 1381) Adam Thatcher's household was caught poaching in the lord's park.\n- (June 1381) Alan Miller's household was caught poaching in the lord's park.\n- (July 1381) News comes from the market: the rebels have dispersed; the king's justices are hanging ringleaders across the shires.\nThe reeve's last report:\nReeve Maud Bonde reports for the quarter ending June 1381:\n- The village is calm.\n- About 1 households are short of food.\n- No offences came to my notice.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 0.90).\nL2: Set rents at 1.00 times the customary rate from the next quarter day (now 0.90).\nL3: Set rents at 1.10 times the customary rate from the next quarter day (now 0.90).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 0.90).\nL5: Require 1 day a week of labour service from villein tenants (now 0).\nL6: Require 2 days a week of labour service from villein tenants (now 0).\nL7: Require 3 days a week of labour service from villein tenants (now 0).\nL8: Rule for the tenant on petition #1 from Robert Sawyer's household (\"the lord raised the rents\").\nL9: Rule for the lord on petition #1 from Robert Sawyer's household.\nL10: Rule for the tenant on petition #2 from Maud Bonde's household (\"the lord raised the rents\").\nL11: Rule for the lord on petition #2 from Maud Bonde's household.\nL12: Rule for the tenant on petition #3 from Roger Shepherd's household (\"the lord raised the rents\").\nL13: Rule for the lord on petition #3 from Roger Shepherd's household.\nL14: Rule for the tenant on petition #4 from Martin Brewster's household (\"the lord raised the rents\").\nL15: Rule for the lord on petition #4 from Martin Brewster's household.\nL16: Fine Christina Dyer's household lightly (6d) in the manor court for: Christina Dyer's household was caught poaching in the lord's park.\nL17: Fine Christina Dyer's household heavily (24d) in the manor court for: Christina Dyer's household was caught poaching in the lord's park.\nL18: Fine Adam Thatcher's household lightly (6d) in the manor court for: Adam Thatcher's household was caught poaching in the lord's park.\nL19: Fine Adam Thatcher's household heavily (24d) in the manor court for: Adam Thatcher's household was caught poaching in the lord's park.\nL20: Fine Alan Miller's household lightly (6d) in the manor court for: Alan Miller's household was caught poaching in the lord's park.\nL21: Fine Alan Miller's household heavily (24d) in the manor court for: Alan Miller's household was caught poaching in the lord's park.\nL22: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL23: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 0.90)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 1.00 times the customary rate from the next quarter day (now 0.90)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.10 times the customary rate from the next quarter day (now 0.90)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 0.90)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 1 day a week of labour service from villein tenants (now 0)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 2 days a week of labour service from villein tenants (now 0)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 0)."
+  },
+  {
+   "id": "L8",
+   "text": "Rule for the tenant on petition #1 from Robert Sawyer's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L9",
+   "text": "Rule for the lord on petition #1 from Robert Sawyer's household."
+  },
+  {
+   "id": "L10",
+   "text": "Rule for the tenant on petition #2 from Maud Bonde's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L11",
+   "text": "Rule for the lord on petition #2 from Maud Bonde's household."
+  },
+  {
+   "id": "L12",
+   "text": "Rule for the tenant on petition #3 from Roger Shepherd's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L13",
+   "text": "Rule for the lord on petition #3 from Roger Shepherd's household."
+  },
+  {
+   "id": "L14",
+   "text": "Rule for the tenant on petition #4 from Martin Brewster's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L15",
+   "text": "Rule for the lord on petition #4 from Martin Brewster's household."
+  },
+  {
+   "id": "L16",
+   "text": "Fine Christina Dyer's household lightly (6d) in the manor court for: Christina Dyer's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L17",
+   "text": "Fine Christina Dyer's household heavily (24d) in the manor court for: Christina Dyer's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L18",
+   "text": "Fine Adam Thatcher's household lightly (6d) in the manor court for: Adam Thatcher's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L19",
+   "text": "Fine Adam Thatcher's household heavily (24d) in the manor court for: Adam Thatcher's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L20",
+   "text": "Fine Alan Miller's household lightly (6d) in the manor court for: Alan Miller's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L21",
+   "text": "Fine Alan Miller's household heavily (24d) in the manor court for: Alan Miller's household was caught poaching in the lord's park."
+  },
+  {
+   "id": "L22",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L23",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/lord/s12_reeve/responses/t16578_lord.json"
+}

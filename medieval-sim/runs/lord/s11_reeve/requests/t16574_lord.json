@@ -1,0 +1,81 @@
+{
+ "key": "t16574_lord",
+ "role": "lord",
+ "date": "March 1381",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is March 1381.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You do not see into your tenants' hearts: you know only what your ledgers, your court rolls and your reeve tell you.\nManor ledger: 3143d in your coffers. 32 tenant households, about 125 souls.\nRents stand at 1.00 times the customary rate; villeins owe 1 days a week of labour service on the demesne. Grain sells at 5.4d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\nRent arrears:\n- none\nPending petitions to the manor court:\n- #1 from Martin Walshe's household: the lord raised the rents\n- #2 from Nicholas Coke's household: the lord raised the rents\n- #3 from Walter Bonde's household: the lord raised the rents\n- #4 from John Gardiner's household: the lord raised the rents\n- #5 from Christina Pain's household: the lord raised the rents\n- #6 from Adam Sclatter's household: the lord raised the rents\n- #7 from William Gerard's household: the lord raised the rents\n- #8 from Margaret Smith's household: the lord raised the rents\n- #9 from Peter atte Brook's household: the lord raised the rents\n- #10 from Lettice Dyer's household: the lord raised the rents\n- #11 from Ralph Benet's household: the lord raised the rents\n- #12 from Gilbert Brewster's household: the lord raised the rents\nMatters known to you and your steward (last six months):\n- (September 1380) The manor court fined Peter Turner's household 6d (lightly) for: Peter Turner's household was caught poaching in the lord's park.\n- (September 1380) Sir Ralph Daunsey lowered rents to 1.00 of the customary rate and remitted a day of service (1 day a week now).\n- (November 1380) Alan Pain died, aged 30.\n- (November 1380) The lord took the best beast of Christina Pain's household as heriot.\nThe reeve's last report:\nReeve Ralph Benet reports for the quarter ending December 1380:\n- The village is calm.\n- About 0 households are short of food.\n- No offences came to my notice.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 1.00).\nL2: Set rents at 0.90 times the customary rate from the next quarter day (now 1.00).\nL3: Set rents at 1.10 times the customary rate from the next quarter day (now 1.00).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 1.00).\nL5: Require 0 days a week of labour service from villein tenants (now 1).\nL6: Require 2 days a week of labour service from villein tenants (now 1).\nL7: Require 3 days a week of labour service from villein tenants (now 1).\nL8: Rule for the tenant on petition #1 from Martin Walshe's household (\"the lord raised the rents\").\nL9: Rule for the lord on petition #1 from Martin Walshe's household.\nL10: Rule for the tenant on petition #2 from Nicholas Coke's household (\"the lord raised the rents\").\nL11: Rule for the lord on petition #2 from Nicholas Coke's household.\nL12: Rule for the tenant on petition #3 from Walter Bonde's household (\"the lord raised the rents\").\nL13: Rule for the lord on petition #3 from Walter Bonde's household.\nL14: Rule for the tenant on petition #4 from John Gardiner's household (\"the lord raised the rents\").\nL15: Rule for the lord on petition #4 from John Gardiner's household.\nL16: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL17: Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year.\nL18: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 0.90 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.10 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 1.00)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 0 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 2 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 1)."
+  },
+  {
+   "id": "L8",
+   "text": "Rule for the tenant on petition #1 from Martin Walshe's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L9",
+   "text": "Rule for the lord on petition #1 from Martin Walshe's household."
+  },
+  {
+   "id": "L10",
+   "text": "Rule for the tenant on petition #2 from Nicholas Coke's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L11",
+   "text": "Rule for the lord on petition #2 from Nicholas Coke's household."
+  },
+  {
+   "id": "L12",
+   "text": "Rule for the tenant on petition #3 from Walter Bonde's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L13",
+   "text": "Rule for the lord on petition #3 from Walter Bonde's household."
+  },
+  {
+   "id": "L14",
+   "text": "Rule for the tenant on petition #4 from John Gardiner's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L15",
+   "text": "Rule for the lord on petition #4 from John Gardiner's household."
+  },
+  {
+   "id": "L16",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L17",
+   "text": "Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year."
+  },
+  {
+   "id": "L18",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/lord/s11_reeve/responses/t16574_lord.json"
+}

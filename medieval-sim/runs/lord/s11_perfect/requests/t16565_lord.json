@@ -1,0 +1,81 @@
+{
+ "key": "t16565_lord",
+ "role": "lord",
+ "date": "June 1380",
+ "prompt": "You are Sir Ralph Daunsey, lord of the manor of Wynmere, England. It is June 1380.\nYour concerns are your income, your standing with your peers and the Crown, and order on your manor. You have an exact account of the state of the village, given below in place of the reeve's report.\nManor ledger: 1639d in your coffers. 32 tenant households, about 120 souls.\nRents stand at 1.10 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 7.0d a bushel; a day's labour pays about 1.6d (the king's statute caps wages).\nRent arrears:\n- none\nPending petitions to the manor court:\n- #1 from Nicholas Coke's household: the lord raised the rents\n- #2 from Margaret Smith's household: the lord raised the rents\n- #3 from Roger Herring's household: the lord raised the rents\n- #4 from Walter Bonde's household: the lord raised the rents\n- #5 from Ralph Benet's household: the lord raised the rents\n- #6 from Richard Fletcher's household: the lord raised the rents\n- #7 from Martin Walshe's household: the lord raised the rents\n- #8 from Geoffrey Swein's household: the lord raised the rents\nMatters known to you and your steward (last six months):\n- (March 1380) Nicholas Coke's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (March 1380) Margaret Smith's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (March 1380) Roger Herring's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (March 1380) Walter Bonde's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (March 1380) Ralph Benet's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (March 1380) Richard Fletcher's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (March 1380) Martin Walshe's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (March 1380) Geoffrey Swein's household petitioned the manor court over an old grievance (the lord raised the rents).\n- (May 1380) Richard Dyer died, aged 46.\nThe account of the village:\nTrue state of the village for the quarter ending March 1380 (exact, from the simulation):\n- The village is grumbling (mean discontent 0.21 on a 0-1 scale; above 0.5 is dangerous).\n- 0 households are short of food.\n- Most discontented: Nicholas Freman's household (0.28), Amice Colyn's household (0.28), Amice Carter's household (0.25).\n- No offences this quarter.\n\nChoose between 1 and 4 actions from this list (at most one rent level, one service level, one verdict per petition, one fine per offence). No other action is possible.\nL1: Set rents at 0.80 times the customary rate from the next quarter day (now 1.10).\nL2: Set rents at 0.90 times the customary rate from the next quarter day (now 1.10).\nL3: Set rents at 1.00 times the customary rate from the next quarter day (now 1.10).\nL4: Set rents at 1.25 times the customary rate from the next quarter day (now 1.10).\nL5: Require 0 days a week of labour service from villein tenants (now 2).\nL6: Require 1 day a week of labour service from villein tenants (now 2).\nL7: Require 3 days a week of labour service from villein tenants (now 2).\nL8: Rule for the tenant on petition #1 from Nicholas Coke's household (\"the lord raised the rents\").\nL9: Rule for the lord on petition #1 from Nicholas Coke's household.\nL10: Rule for the tenant on petition #2 from Margaret Smith's household (\"the lord raised the rents\").\nL11: Rule for the lord on petition #2 from Margaret Smith's household.\nL12: Rule for the tenant on petition #3 from Roger Herring's household (\"the lord raised the rents\").\nL13: Rule for the lord on petition #3 from Roger Herring's household.\nL14: Rule for the tenant on petition #4 from Walter Bonde's household (\"the lord raised the rents\").\nL15: Rule for the lord on petition #4 from Walter Bonde's household.\nL16: Make a public concession: lower rents by a tenth and remit one day of weekly labour service.\nL17: Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year.\nL18: Change nothing this quarter.\n\nAnswer with JSON only: {\"choices\": [\"<option id>\", ...], \"intent\": \"<one or two sentences in your own voice explaining your reasoning>\"}",
+ "options": [
+  {
+   "id": "L1",
+   "text": "Set rents at 0.80 times the customary rate from the next quarter day (now 1.10)."
+  },
+  {
+   "id": "L2",
+   "text": "Set rents at 0.90 times the customary rate from the next quarter day (now 1.10)."
+  },
+  {
+   "id": "L3",
+   "text": "Set rents at 1.00 times the customary rate from the next quarter day (now 1.10)."
+  },
+  {
+   "id": "L4",
+   "text": "Set rents at 1.25 times the customary rate from the next quarter day (now 1.10)."
+  },
+  {
+   "id": "L5",
+   "text": "Require 0 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L6",
+   "text": "Require 1 day a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L7",
+   "text": "Require 3 days a week of labour service from villein tenants (now 2)."
+  },
+  {
+   "id": "L8",
+   "text": "Rule for the tenant on petition #1 from Nicholas Coke's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L9",
+   "text": "Rule for the lord on petition #1 from Nicholas Coke's household."
+  },
+  {
+   "id": "L10",
+   "text": "Rule for the tenant on petition #2 from Margaret Smith's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L11",
+   "text": "Rule for the lord on petition #2 from Margaret Smith's household."
+  },
+  {
+   "id": "L12",
+   "text": "Rule for the tenant on petition #3 from Roger Herring's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L13",
+   "text": "Rule for the lord on petition #3 from Roger Herring's household."
+  },
+  {
+   "id": "L14",
+   "text": "Rule for the tenant on petition #4 from Walter Bonde's household (\"the lord raised the rents\")."
+  },
+  {
+   "id": "L15",
+   "text": "Rule for the lord on petition #4 from Walter Bonde's household."
+  },
+  {
+   "id": "L16",
+   "text": "Make a public concession: lower rents by a tenth and remit one day of weekly labour service."
+  },
+  {
+   "id": "L17",
+   "text": "Pay 120d to secure the sheriff's and the king's justices' support against disorder for the coming year."
+  },
+  {
+   "id": "L18",
+   "text": "Change nothing this quarter."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/lord/s11_perfect/responses/t16565_lord.json"
+}

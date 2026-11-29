@@ -1,0 +1,21 @@
+{
+ "key": "t16568_reeve",
+ "role": "reeve",
+ "date": "September 1380",
+ "prompt": "You are John Pecche, aged 52, reeve of the manor of Wynmere, England, chosen from among the villein tenants. It is September 1380.\nTemperament: reckless, conventionally devout. You hold a full virgate (about 30 acres); you feel content enough about your own lot.\nAt the end of this quarter you must report to the lord, Sir Ralph Daunsey, on the village. The lord cannot see into the village himself; he relies on you. Your neighbours will live with what you tell him. You will also have to live with your neighbours.\nWhat you know of recent events (oldest first):\n- (June 1380) Nicholas Walshe's household poached in the lord's park without being caught.\n- (June 1380) Hugh Colyn's household petitioned the manor court: the lord raised the rents.\n- (June 1380) Alan Fletcher's household petitioned the manor court: the lord raised the rents.\n- (June 1380) John Pecche's household petitioned the manor court: the lord raised the rents.\n- (June 1380) Alan Fletcher's household refused to lend grain to Adam Gardiner's household.\n- (June 1380) Reeve John Pecche made the quarterly report to the lord.\n- (August 1380) The harvest was middling (about 3.5 bushels reaped for each sown); grain sells at 8.2d a bushel.\n- (August 1380) Alan Baker died, aged 44.\n- (September 1380) Sir Ralph Daunsey set rents at 1.00 times the customary rate.\n- (September 1380) The manor court fined Roger Crane's household 6d (lightly) for: Roger Crane's household was caught poaching in the lord's park.\nThe lord's terms: Rents stand at 1.00 times the customary rate; villeins owe 2 days a week of labour service on the demesne. Grain sells at 8.2d a bushel; a day's labour pays about 2.0d (the king's statute caps wages).\n\nChoose exactly ONE stance for your report; the details will follow from it.\nR1: Report truthfully to the lord about the mood of the village and any offences you know of.\nR2: Play down the village's troubles and shield your neighbours from the lord's notice.\nR3: Paint the village as more unruly than it is and name likely troublemakers, to win the lord's favour.\n\nAnswer with JSON only: {\"choice\": \"<option id>\", \"intent\": \"<one sentence in your own voice explaining why>\"}",
+ "options": [
+  {
+   "id": "R1",
+   "text": "Report truthfully to the lord about the mood of the village and any offences you know of."
+  },
+  {
+   "id": "R2",
+   "text": "Play down the village's troubles and shield your neighbours from the lord's notice."
+  },
+  {
+   "id": "R3",
+   "text": "Paint the village as more unruly than it is and name likely troublemakers, to win the lord's favour."
+  }
+ ],
+ "response_path": "/home/user/sparxsparx/medieval-sim/runs/haiku/responses/t16568_reeve.json"
+}
